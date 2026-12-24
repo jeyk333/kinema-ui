@@ -1,0 +1,1047 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "kinema",
+  "homepage": "https://kinemaui.com",
+  "items": [
+    {
+      "name": "kinema-base",
+      "type": "registry:item",
+      "title": "Kinema base",
+      "description": "Shared motion tokens, keyframes and the motion presets every Kinema component uses.",
+      "dependencies": [
+        "motion",
+        "clsx",
+        "tailwind-merge",
+        "class-variance-authority"
+      ],
+      "files": [
+        {
+          "path": "lib/motion.ts",
+          "type": "registry:lib",
+          "target": "lib/motion.ts"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "ease-kinema": "var(--kinema-ease-out)",
+          "color-success": "var(--success)",
+          "color-warning": "var(--warning)"
+        },
+        "light": {
+          "kinema-ease-out": "cubic-bezier(0.22, 1, 0.36, 1)",
+          "kinema-press": "0.97",
+          "success": "oklch(0.52 0.13 155)",
+          "warning": "oklch(0.62 0.14 70)"
+        },
+        "dark": {
+          "success": "oklch(0.72 0.14 155)",
+          "warning": "oklch(0.78 0.13 75)"
+        }
+      },
+      "css": {
+        "@property --kinema-angle": {
+          "syntax": "\"<angle>\"",
+          "initial-value": "0deg",
+          "inherits": "false"
+        },
+        "@keyframes kinema-turn": {
+          "to": {
+            "--kinema-angle": "360deg"
+          }
+        },
+        "@keyframes kinema-shimmer": {
+          "to": {
+            "transform": "translateX(100%)"
+          }
+        },
+        "@keyframes kinema-fade-in": {
+          "from": {
+            "opacity": "0"
+          }
+        },
+        "@keyframes kinema-pop-in": {
+          "from": {
+            "transform": "scale(0.4)",
+            "opacity": "0"
+          }
+        },
+        "@keyframes kinema-bump": {
+          "from": {
+            "transform": "scale(0.85)"
+          }
+        },
+        "@keyframes kinema-blink": {
+          "50%": {
+            "opacity": "0"
+          }
+        },
+        "@keyframes kinema-shake": {
+          "20%": {
+            "transform": "translateX(-4px)"
+          },
+          "40%": {
+            "transform": "translateX(4px)"
+          },
+          "60%": {
+            "transform": "translateX(-2px)"
+          },
+          "80%": {
+            "transform": "translateX(2px)"
+          }
+        },
+        "@keyframes kinema-indeterminate": {
+          "from": {
+            "transform": "translateX(-100%)"
+          },
+          "to": {
+            "transform": "translateX(250%)"
+          }
+        },
+        "@keyframes kinema-draw": {
+          "from": {
+            "stroke-dashoffset": "1"
+          },
+          "to": {
+            "stroke-dashoffset": "0"
+          }
+        },
+        "@keyframes kinema-rise-in": {
+          "from": {
+            "opacity": "0",
+            "transform": "translateY(var(--kinema-rise, 6px)) scale(0.97)",
+            "filter": "blur(3px)"
+          }
+        },
+        "@keyframes kinema-sink-out": {
+          "to": {
+            "opacity": "0",
+            "transform": "translateY(var(--kinema-rise, 4px)) scale(0.98)",
+            "filter": "blur(2px)"
+          }
+        },
+        "@keyframes kinema-expand": {
+          "from": {
+            "height": "0",
+            "opacity": "0",
+            "filter": "blur(2px)"
+          },
+          "to": {
+            "height": "var(--radix-accordion-content-height)",
+            "opacity": "1",
+            "filter": "blur(0)"
+          }
+        },
+        "@keyframes kinema-collapse": {
+          "from": {
+            "height": "var(--radix-accordion-content-height)",
+            "opacity": "1"
+          },
+          "to": {
+            "height": "0",
+            "opacity": "0"
+          }
+        },
+        "@layer components": {
+          ".kinema-pop": {
+            "transform-origin": "var(--radix-popover-content-transform-origin, var(--radix-dropdown-menu-content-transform-origin, var(--radix-select-content-transform-origin, var(--radix-tooltip-content-transform-origin, center))))"
+          },
+          ".kinema-pop[data-state=\"open\"], .kinema-pop[data-state=\"delayed-open\"], .kinema-pop[data-state=\"instant-open\"]": {
+            "animation": "kinema-rise-in calc(220ms / var(--kinema-speed, 1)) var(--kinema-ease-out)"
+          },
+          ".kinema-pop[data-state=\"closed\"]": {
+            "animation": "kinema-sink-out calc(140ms / var(--kinema-speed, 1)) ease-in forwards"
+          },
+          ".kinema-pop[data-side=\"top\"]": {
+            "--kinema-rise": "-6px"
+          },
+          ".kinema-pop[data-side=\"left\"], .kinema-pop[data-side=\"right\"]": {
+            "--kinema-rise": "0px"
+          }
+        }
+      },
+      "registryDependencies": []
+    },
+    {
+      "name": "use-controllable-state",
+      "type": "registry:hook",
+      "title": "useControllableState",
+      "description": "State that works controlled or uncontrolled.",
+      "files": [
+        {
+          "path": "registry/kinema/hooks/use-controllable-state.ts",
+          "type": "registry:hook"
+        }
+      ],
+      "registryDependencies": []
+    },
+    {
+      "name": "button",
+      "type": "registry:ui",
+      "title": "Button",
+      "description": "Button with shine, glow, push and aurora variants, pill and square shapes, a nudging trailing icon and a loading state that keeps its width.",
+      "dependencies": [
+        "radix-ui",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/button.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "input",
+      "type": "registry:ui",
+      "title": "Input",
+      "description": "Input with prefix and suffix slots, plus Textarea that grows with content.",
+      "dependencies": [],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/input.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "textarea",
+      "type": "registry:ui",
+      "title": "Textarea",
+      "description": "Auto-growing textarea.",
+      "dependencies": [],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/input.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/textarea.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "label",
+      "type": "registry:ui",
+      "title": "Label",
+      "description": "Accessible label.",
+      "dependencies": [
+        "radix-ui"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/label.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "checkbox",
+      "type": "registry:ui",
+      "title": "Checkbox",
+      "description": "Checkbox whose tick draws itself, with an indeterminate state.",
+      "dependencies": [
+        "radix-ui"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/checkbox.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "switch",
+      "type": "registry:ui",
+      "title": "Switch",
+      "description": "Switch whose thumb springs across and stretches while pressed.",
+      "dependencies": [
+        "radix-ui"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/switch.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "radio-group",
+      "type": "registry:ui",
+      "title": "Radio group",
+      "description": "Radio group with a springy dot.",
+      "dependencies": [
+        "radix-ui"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/radio-group.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "tabs",
+      "type": "registry:ui",
+      "title": "Tabs",
+      "description": "Tabs with a gliding indicator and directional panel transitions.",
+      "dependencies": [
+        "radix-ui",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/use-controllable-state.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/tabs.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "segmented-control",
+      "type": "registry:ui",
+      "title": "Segmented control",
+      "description": "Single-choice switcher with radio semantics and a gliding pill.",
+      "dependencies": [
+        "radix-ui",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/use-controllable-state.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/segmented-control.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "dialog",
+      "type": "registry:ui",
+      "title": "Dialog",
+      "description": "Spring dialog with a required mode that shakes instead of closing.",
+      "dependencies": [
+        "radix-ui",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/use-controllable-state.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/dialog.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sheet",
+      "type": "registry:ui",
+      "title": "Sheet",
+      "description": "Edge sheet you can drag or swipe away.",
+      "dependencies": [
+        "radix-ui",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/use-controllable-state.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/sheet.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "popover",
+      "type": "registry:ui",
+      "title": "Popover",
+      "description": "Popover that grows from its trigger.",
+      "dependencies": [
+        "radix-ui"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/popover.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "tooltip",
+      "type": "registry:ui",
+      "title": "Tooltip",
+      "description": "Tooltip with optional keyboard shortcut.",
+      "dependencies": [
+        "radix-ui"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/tooltip.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "dropdown-menu",
+      "type": "registry:ui",
+      "title": "Dropdown menu",
+      "description": "Menu whose highlight glides between items, with submenus, checkbox and radio items.",
+      "dependencies": [
+        "radix-ui",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/dropdown-menu.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "select",
+      "type": "registry:ui",
+      "title": "Select",
+      "description": "Select with item descriptions and a drawn check.",
+      "dependencies": [
+        "radix-ui"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/input.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/select.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "accordion",
+      "type": "registry:ui",
+      "title": "Accordion",
+      "description": "Accordion that animates to real content height.",
+      "dependencies": [
+        "radix-ui"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/accordion.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "slider",
+      "type": "registry:ui",
+      "title": "Slider",
+      "description": "Slider with growing thumbs and formatted value bubbles.",
+      "dependencies": [
+        "radix-ui"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/use-controllable-state.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/slider.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "toast",
+      "type": "registry:ui",
+      "title": "Toast",
+      "description": "Stacking toasts with swipe to dismiss, pause on hover, promise and undo.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/toast.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "badge",
+      "type": "registry:ui",
+      "title": "Badge",
+      "description": "Badge with status variants and a live dot.",
+      "dependencies": [
+        "radix-ui"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/badge.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "avatar",
+      "type": "registry:ui",
+      "title": "Avatar",
+      "description": "Avatar and an avatar group that fans out on hover.",
+      "dependencies": [
+        "radix-ui"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/avatar.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "skeleton",
+      "type": "registry:ui",
+      "title": "Skeleton",
+      "description": "Skeleton with a soft shimmer.",
+      "dependencies": [],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/skeleton.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "card",
+      "type": "registry:ui",
+      "title": "Card",
+      "description": "Card, Separator and Kbd.",
+      "dependencies": [],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sortable-list",
+      "type": "registry:ui",
+      "title": "Sortable list",
+      "description": "Reorderable list by drag, touch or keyboard, with screen reader announcements.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/sortable-list.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "command",
+      "type": "registry:ui",
+      "title": "Command palette",
+      "description": "⌘K search with fuzzy ranking, groups and a gliding highlight.",
+      "dependencies": [
+        "radix-ui",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/command.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "combobox",
+      "type": "registry:ui",
+      "title": "Combobox",
+      "description": "Searchable single or multi select with animated chips and a Create row.",
+      "dependencies": [
+        "radix-ui",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/command.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/combobox.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "otp-input",
+      "type": "registry:ui",
+      "title": "OTP input",
+      "description": "One-time code boxes backed by a single input, with paste and SMS autofill.",
+      "dependencies": [],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/otp-input.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "progress",
+      "type": "registry:ui",
+      "title": "Progress",
+      "description": "Linear and ring progress that spring to their value.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/progress.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "alert",
+      "type": "registry:ui",
+      "title": "Alert",
+      "description": "Status messages with actions and a smooth dismiss.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/alert.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "hover-card",
+      "type": "registry:ui",
+      "title": "Hover card",
+      "description": "Rich preview on hover or focus.",
+      "dependencies": [
+        "radix-ui"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/hover-card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "toggle-group",
+      "type": "registry:ui",
+      "title": "Toggle group",
+      "description": "Single or multiple toggle buttons.",
+      "dependencies": [
+        "radix-ui"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/toggle-group.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "pagination",
+      "type": "registry:ui",
+      "title": "Pagination",
+      "description": "Page numbers with a gliding current-page marker.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/use-controllable-state.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/pagination.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "breadcrumb",
+      "type": "registry:ui",
+      "title": "Breadcrumb",
+      "description": "Breadcrumb trail that collapses its middle into a menu.",
+      "dependencies": [],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/dropdown-menu.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/breadcrumb.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "stepper",
+      "type": "registry:ui",
+      "title": "Stepper",
+      "description": "Multi-step progress with filling connectors.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/stepper.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "navbar-01",
+      "type": "registry:block",
+      "title": "Navbar",
+      "description": "Sticky top bar that blurs on scroll, with an animated mobile menu.",
+      "categories": [
+        "marketing"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/navbar-01.tsx",
+          "type": "registry:component",
+          "target": "components/sections/navbar-01.tsx"
+        }
+      ]
+    },
+    {
+      "name": "hero-01",
+      "type": "registry:block",
+      "title": "Hero with product window",
+      "description": "Centred headline and actions, with a product window that tilts up into view.",
+      "categories": [
+        "marketing"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/button.json",
+        "https://kinemaui.com/r/badge.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/hero-01.tsx",
+          "type": "registry:component",
+          "target": "components/sections/hero-01.tsx"
+        }
+      ]
+    },
+    {
+      "name": "features-01",
+      "type": "registry:block",
+      "title": "Bento features",
+      "description": "Feature grid with small animated visuals that play as you scroll.",
+      "categories": [
+        "marketing"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/features-01.tsx",
+          "type": "registry:component",
+          "target": "components/sections/features-01.tsx"
+        }
+      ]
+    },
+    {
+      "name": "features-02",
+      "type": "registry:block",
+      "title": "Feature grid",
+      "description": "Six features with icons in a clean three-column grid.",
+      "categories": [
+        "marketing"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/features-02.tsx",
+          "type": "registry:component",
+          "target": "components/sections/features-02.tsx"
+        }
+      ]
+    },
+    {
+      "name": "faq-01",
+      "type": "registry:block",
+      "title": "FAQ",
+      "description": "Two-column FAQ with an accordion and a contact link.",
+      "categories": [
+        "marketing"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/accordion.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/faq-01.tsx",
+          "type": "registry:component",
+          "target": "components/sections/faq-01.tsx"
+        }
+      ]
+    },
+    {
+      "name": "cta-01",
+      "type": "registry:block",
+      "title": "Call to action",
+      "description": "Bold call to action on the brand colour with a slowly drifting glow.",
+      "categories": [
+        "marketing"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/cta-01.tsx",
+          "type": "registry:component",
+          "target": "components/sections/cta-01.tsx"
+        }
+      ]
+    },
+    {
+      "name": "footer-01",
+      "type": "registry:block",
+      "title": "Footer",
+      "description": "Brand, four link columns and a status line.",
+      "categories": [
+        "marketing"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/footer-01.tsx",
+          "type": "registry:component",
+          "target": "components/sections/footer-01.tsx"
+        }
+      ]
+    },
+    {
+      "name": "empty-state-01",
+      "type": "registry:block",
+      "title": "Empty state",
+      "description": "Friendly empty state with a floating illustration and two actions.",
+      "categories": [
+        "app-ui"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/empty-state-01.tsx",
+          "type": "registry:component",
+          "target": "components/sections/empty-state-01.tsx"
+        }
+      ]
+    },
+    {
+      "name": "sign-in-01",
+      "type": "registry:block",
+      "title": "Sign in",
+      "description": "Email and password with show/hide, remember me, magic link and SSO options.",
+      "categories": [
+        "auth"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/button.json",
+        "https://kinemaui.com/r/input.json",
+        "https://kinemaui.com/r/label.json",
+        "https://kinemaui.com/r/checkbox.json",
+        "https://kinemaui.com/r/toast.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/sign-in-01.tsx",
+          "type": "registry:component",
+          "target": "components/sections/sign-in-01.tsx"
+        }
+      ]
+    },
+    {
+      "name": "forgot-password-01",
+      "type": "registry:block",
+      "title": "Forgot password",
+      "description": "Ask for an email, then slide to a check-your-inbox state.",
+      "categories": [
+        "auth"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/button.json",
+        "https://kinemaui.com/r/input.json",
+        "https://kinemaui.com/r/label.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/forgot-password-01.tsx",
+          "type": "registry:component",
+          "target": "components/sections/forgot-password-01.tsx"
+        }
+      ]
+    },
+    {
+      "name": "prompt-box-01",
+      "type": "registry:block",
+      "title": "Prompt box",
+      "description": "Composer that grows with text, file chips, a model picker and a send button that turns into Stop.",
+      "categories": [
+        "ai"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/dropdown-menu.json",
+        "https://kinemaui.com/r/tooltip.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/prompt-box-01.tsx",
+          "type": "registry:component",
+          "target": "components/sections/prompt-box-01.tsx"
+        }
+      ]
+    }
+  ]
+}

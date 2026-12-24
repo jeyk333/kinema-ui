@@ -1,0 +1,50 @@
+# Kinema UI
+
+Animated, accessible React components for shadcn/ui projects. Tailwind v4, Radix and Motion.
+You install them with the shadcn CLI and the source lands in your project, so it's yours to change.
+
+**Docs and live playgrounds: https://kinemaui.com**
+
+## Install
+
+In a project set up with shadcn and Tailwind v4:
+
+```bash
+npx shadcn@latest add https://kinemaui.com/r/button.json
+```
+
+Or add the registry once and install by name:
+
+```json
+{ "registries": { "@kinema": "https://kinemaui.com/r/{name}.json" } }
+```
+
+```bash
+npx shadcn@latest add @kinema/combobox @kinema/command @kinema/sortable-list
+```
+
+## What's free here
+
+33 components: Button, Input, Textarea, Label, Checkbox, Switch, Radio group, Tabs, Segmented control, Dialog, Sheet, Popover, Tooltip, Dropdown menu, Select, Accordion, Slider, Toast, Badge, Avatar, Skeleton, Card, Sortable list, Command palette, Combobox, OTP input, Progress, Alert, Hover card, Toggle group, Pagination, Breadcrumb, Stepper.
+
+11 sections: Navbar, Hero with product window, Bento features, Feature grid, FAQ, Call to action, Footer, Empty state, Sign in, Forgot password, Prompt box.
+
+Every animation shares one set of springs, so you can retune the whole library with
+`<KinemaMotion speed bounce>`, and everything respects Reduce Motion.
+
+## Kinema Pro
+
+Advanced components (date range picker, file upload, mention input, tree view, animated number),
+app sections and full page templates are part of Kinema Pro: https://kinemaui.com/pricing
+
+## Layout
+
+- `registry/kinema/ui` components
+- `registry/kinema/sections` sections
+- `registry/kinema/hooks` shared hooks
+- `lib/motion.ts` the motion presets
+- `registry.json` the shadcn registry definition (build with `npx shadcn build`)
+
+## Licence
+
+MIT. See [LICENSE](./LICENSE).
