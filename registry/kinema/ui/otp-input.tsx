@@ -19,6 +19,7 @@ export function OtpInput({
   groupSize,
   invalid,
   disabled,
+  autoFocus,
   className,
   "aria-label": ariaLabel = "One-time code",
 }: {
@@ -32,6 +33,8 @@ export function OtpInput({
   groupSize?: number;
   invalid?: boolean;
   disabled?: boolean;
+  /** Focus the code field on mount. */
+  autoFocus?: boolean;
   className?: string;
   "aria-label"?: string;
 }) {
@@ -57,6 +60,7 @@ export function OtpInput({
         ref={ref}
         value={value}
         disabled={disabled}
+        autoFocus={autoFocus}
         aria-label={ariaLabel}
         aria-invalid={invalid || undefined}
         inputMode={pattern === "digits" ? "numeric" : "text"}
