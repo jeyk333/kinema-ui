@@ -18,9 +18,9 @@ Kinema is listed in the official shadcn registry directory, so no setup is neede
 
 ## What's free here
 
-45 components: Button, Input, Textarea, Label, Checkbox, Switch, Radio group, Tabs, Segmented control, Dialog, Sheet, Popover, Tooltip, Dropdown menu, Select, Accordion, Slider, Toast, Badge, Avatar, Skeleton, Card, Sortable list, Command palette, Combobox, OTP input, Progress, Alert, Hover card, Toggle group, Pagination, Breadcrumb, Stepper, Liquid tabs, Scrub chart, Activity heatmap, Scrub input, Hold to confirm, Streaming text, Gooey menu, Magnetic button, Text morph, Timeline scrubber, Reaction bar, Token meter.
+59 components: Button, Input, Textarea, Label, Checkbox, Switch, Radio group, Tabs, Segmented control, Dialog, Sheet, Popover, Tooltip, Dropdown menu, Select, Accordion, Slider, Toast, Badge, Avatar, Skeleton, Card, Sortable list, Command palette, Combobox, OTP input, Progress, Alert, Hover card, Toggle group, Pagination, Breadcrumb, Stepper, Liquid tabs, Scrub chart, Activity heatmap, Scrub input, Hold to confirm, Streaming text, Gooey menu, Magnetic button, Text morph, Timeline scrubber, Reaction bar, Token meter, Funnel chart, Line chart, Range histogram, Waffle chart, Slope chart, Image compare, Pull to refresh, Spotlight grid, Fling marquee, Tag input, Star rating, Like button, Password strength, Accordion cards.
 
-11 sections: Navbar, Hero with product window, Bento features, Feature grid, FAQ, Call to action, Footer, Empty state, Sign in, Forgot password, Prompt box.
+18 sections: Navbar, Hero with product window, Bento features, Feature grid, FAQ, Call to action, Footer, Logo marquee, Auto-advancing features, Plan comparison, Changelog, Newsletter, Contact form, Blog grid, Empty state, Sign in, Forgot password, Prompt box.
 
 Every animation shares one set of springs, so you can retune the whole library with
 `<KinemaMotion speed bounce>`, and everything respects Reduce Motion.
