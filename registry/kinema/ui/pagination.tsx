@@ -55,7 +55,7 @@ export function Pagination({
     "relative inline-flex h-9 min-w-9 items-center justify-center rounded-md px-2 text-sm font-medium tabular-nums outline-none transition-colors focus-visible:ring-[3px] focus-visible:ring-ring/30 disabled:pointer-events-none disabled:opacity-40";
 
   return (
-    <nav data-slot="pagination" aria-label="Pagination" className={cn("flex items-center gap-1", className)}>
+    <nav data-slot="pagination" aria-label="Pagination" className={cn("flex flex-wrap items-center justify-center gap-1", className)}>
       <button type="button" className={cn(btn, "gap-1 hover:bg-accent")} disabled={page <= 1} onClick={() => setPage(page - 1)} aria-label="Previous page">
         <svg viewBox="0 0 16 16" className="size-4" aria-hidden="true"><path d="M10 4L6 8l4 4" stroke="currentColor" strokeWidth="1.6" fill="none" strokeLinecap="round" strokeLinejoin="round" /></svg>
       </button>

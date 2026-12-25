@@ -156,6 +156,22 @@
           },
           ".kinema-pop[data-side=\"left\"], .kinema-pop[data-side=\"right\"]": {
             "--kinema-rise": "0px"
+          },
+          ".kinema-shimmer-text": {
+            "background": "linear-gradient(90deg, var(--foreground) 35%, color-mix(in oklch, var(--foreground) 30%, transparent) 50%, var(--foreground) 65%) 0 0 / 250% 100%",
+            "-webkit-background-clip": "text",
+            "background-clip": "text",
+            "color": "transparent",
+            "-webkit-text-fill-color": "transparent",
+            "animation": "kinema-text-shimmer 1.6s linear infinite"
+          }
+        },
+        "@keyframes kinema-text-shimmer": {
+          "from": {
+            "background-position": "100% 0"
+          },
+          "to": {
+            "background-position": "-150% 0"
           }
         }
       },
@@ -770,6 +786,226 @@
       "files": [
         {
           "path": "registry/kinema/ui/stepper.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "liquid-tabs",
+      "type": "registry:ui",
+      "title": "Liquid tabs",
+      "description": "Tabs whose indicator melts between tabs like a drop of liquid, using an SVG goo filter.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/use-controllable-state.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/liquid-tabs.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "scrub-chart",
+      "type": "registry:ui",
+      "title": "Scrub chart",
+      "description": "Line chart you scrub with your finger, with press-and-drag range measuring.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/scrub-chart.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "activity-heatmap",
+      "type": "registry:ui",
+      "title": "Activity heatmap",
+      "description": "Contribution grid that fills in with a wave, with tooltips and grid keyboard navigation.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/activity-heatmap.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "scrub-input",
+      "type": "registry:ui",
+      "title": "Scrub input",
+      "description": "Number field you drag like in Figma, with pointer lock, Shift and Alt steps.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/use-controllable-state.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/scrub-input.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "hold-to-confirm",
+      "type": "registry:ui",
+      "title": "Hold to confirm",
+      "description": "Press-and-hold button for destructive actions, with a fill, ring and shake on release.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/hold-to-confirm.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "streaming-text",
+      "type": "registry:ui",
+      "title": "Streaming text",
+      "description": "AI-style streaming text where new words blur in behind a caret, plus useTypewriter.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/streaming-text.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "gooey-menu",
+      "type": "registry:ui",
+      "title": "Gooey menu",
+      "description": "Floating action button that splits into liquid bubbles along an arc.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/use-controllable-state.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/gooey-menu.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "magnetic-button",
+      "type": "registry:ui",
+      "title": "Magnetic button",
+      "description": "Button that leans toward the cursor with a tracking spotlight and parallax label.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/magnetic-button.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "text-morph",
+      "type": "registry:ui",
+      "title": "Text morph",
+      "description": "Rotating words whose shared letters glide into place while the rest blur in and out.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/text-morph.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "timeline-scrubber",
+      "type": "registry:ui",
+      "title": "Timeline scrubber",
+      "description": "Video-style scrubber with chapters, hover preview and keyboard skipping.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/use-controllable-state.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/timeline-scrubber.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "reaction-bar",
+      "type": "registry:ui",
+      "title": "Reaction bar",
+      "description": "Emoji reactions with particle bursts and rolling counters.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/reaction-bar.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "token-meter",
+      "type": "registry:ui",
+      "title": "Token meter",
+      "description": "Context window meter split by system, chat and tools, with warnings near the limit.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/token-meter.tsx",
           "type": "registry:ui"
         }
       ]

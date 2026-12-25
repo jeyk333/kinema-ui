@@ -10,22 +10,19 @@ You install them with the shadcn CLI and the source lands in your project, so it
 In a project set up with shadcn and Tailwind v4:
 
 ```bash
-npx shadcn@latest add https://kinemaui.com/r/button.json
+npx shadcn@latest add @kinema/button
+npx shadcn@latest add @kinema/combobox @kinema/command @kinema/sortable-list
 ```
 
-Or add the registry once and install by name:
+If your shadcn CLI doesn't know `@kinema` yet, add it to `components.json`:
 
 ```json
 { "registries": { "@kinema": "https://kinemaui.com/r/{name}.json" } }
 ```
 
-```bash
-npx shadcn@latest add @kinema/combobox @kinema/command @kinema/sortable-list
-```
-
 ## What's free here
 
-33 components: Button, Input, Textarea, Label, Checkbox, Switch, Radio group, Tabs, Segmented control, Dialog, Sheet, Popover, Tooltip, Dropdown menu, Select, Accordion, Slider, Toast, Badge, Avatar, Skeleton, Card, Sortable list, Command palette, Combobox, OTP input, Progress, Alert, Hover card, Toggle group, Pagination, Breadcrumb, Stepper.
+45 components: Button, Input, Textarea, Label, Checkbox, Switch, Radio group, Tabs, Segmented control, Dialog, Sheet, Popover, Tooltip, Dropdown menu, Select, Accordion, Slider, Toast, Badge, Avatar, Skeleton, Card, Sortable list, Command palette, Combobox, OTP input, Progress, Alert, Hover card, Toggle group, Pagination, Breadcrumb, Stepper, Liquid tabs, Scrub chart, Activity heatmap, Scrub input, Hold to confirm, Streaming text, Gooey menu, Magnetic button, Text morph, Timeline scrubber, Reaction bar, Token meter.
 
 11 sections: Navbar, Hero with product window, Bento features, Feature grid, FAQ, Call to action, Footer, Empty state, Sign in, Forgot password, Prompt box.
 
