@@ -14,11 +14,7 @@ npx shadcn@latest add @kinema/button
 npx shadcn@latest add @kinema/combobox @kinema/command @kinema/sortable-list
 ```
 
-If your shadcn CLI doesn't know `@kinema` yet, add it to `components.json`:
-
-```json
-{ "registries": { "@kinema": "https://kinemaui.com/r/{name}.json" } }
-```
+Kinema is listed in the official shadcn registry directory, so no setup is needed. On an older CLI, use `npx shadcn@latest` or install by URL: `https://kinemaui.com/r/button.json`.
 
 ## What's free here
 

@@ -166,6 +166,11 @@
             "animation": "kinema-text-shimmer 1.6s linear infinite"
           }
         },
+        "@keyframes kinema-flow": {
+          "to": {
+            "stroke-dashoffset": "-14"
+          }
+        },
         "@keyframes kinema-text-shimmer": {
           "from": {
             "background-position": "100% 0"
