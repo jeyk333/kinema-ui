@@ -2965,6 +2965,135 @@
       ]
     },
     {
+      "name": "progress-button",
+      "type": "registry:ui",
+      "title": "Progress button",
+      "description": "A button that fills as its own progress bar, then morphs to a tick or shakes on failure.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/progress-button.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "skeleton-loader",
+      "type": "registry:ui",
+      "title": "Skeleton loader",
+      "description": "Shimmering skeletons that cross-fade into real content without layout jumps.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/skeleton-loader.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "search-list",
+      "type": "registry:ui",
+      "title": "Search list",
+      "description": "A filterable list with highlighted matches and rows that fold away as you type.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/search-list.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "tilt-card",
+      "type": "registry:ui",
+      "title": "Tilt card",
+      "description": "A card that tilts toward the pointer in 3D with a moving glare.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/tilt-card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "shiny-text",
+      "type": "registry:ui",
+      "title": "Shiny text",
+      "description": "Text with a band of light sweeping across it.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/shiny-text.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "secret-field",
+      "type": "registry:ui",
+      "title": "Secret field",
+      "description": "A masked API key field that reveals with a scramble, copies and rolls.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/secret-field.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "animated-list",
+      "type": "registry:ui",
+      "title": "Animated list",
+      "description": "A live feed where new items drop in at the top and older ones slide down.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/animated-list.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
       "name": "navbar-01",
       "type": "registry:block",
       "title": "Navbar",
@@ -4092,6 +4221,131 @@
           "path": "registry/kinema/sections/faq-03.tsx",
           "type": "registry:component",
           "target": "components/sections/faq-03.tsx"
+        }
+      ]
+    },
+    {
+      "name": "gallery-03",
+      "type": "registry:block",
+      "title": "Masonry portfolio",
+      "description": "A masonry photo grid with zoomable lightbox.",
+      "categories": [
+        "marketing"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/masonry-grid.json",
+        "https://kinemaui.com/r/zoomable-image.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/gallery-03.tsx",
+          "type": "registry:component",
+          "target": "components/sections/gallery-03.tsx"
+        }
+      ]
+    },
+    {
+      "name": "loading-01",
+      "type": "registry:block",
+      "title": "Loading to live",
+      "description": "Skeletons that give way to a profile and a live activity feed.",
+      "categories": [
+        "app-ui"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/skeleton-loader.json",
+        "https://kinemaui.com/r/animated-list.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/loading-01.tsx",
+          "type": "registry:component",
+          "target": "components/sections/loading-01.tsx"
+        }
+      ]
+    },
+    {
+      "name": "api-keys-02",
+      "type": "registry:block",
+      "title": "API credentials",
+      "description": "Secret and publishable keys that reveal, copy and roll.",
+      "categories": [
+        "app-ui"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/button.json",
+        "https://kinemaui.com/r/secret-field.json",
+        "https://kinemaui.com/r/toast.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/api-keys-02.tsx",
+          "type": "registry:component",
+          "target": "components/sections/api-keys-02.tsx"
+        }
+      ]
+    },
+    {
+      "name": "cards-01",
+      "type": "registry:block",
+      "title": "Tilting trip cards",
+      "description": "Destination cards that tilt toward your pointer.",
+      "categories": [
+        "marketing"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/tilt-card.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/cards-01.tsx",
+          "type": "registry:component",
+          "target": "components/sections/cards-01.tsx"
+        }
+      ]
+    },
+    {
+      "name": "launch-01",
+      "type": "registry:block",
+      "title": "Launch announcement",
+      "description": "A shimmering badge and a download button that shows its own progress.",
+      "categories": [
+        "marketing"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/progress-button.json",
+        "https://kinemaui.com/r/shiny-text.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/launch-01.tsx",
+          "type": "registry:component",
+          "target": "components/sections/launch-01.tsx"
         }
       ]
     },
