@@ -1923,6 +1923,348 @@
       ]
     },
     {
+      "name": "avatar-stack",
+      "type": "registry:ui",
+      "title": "Avatar stack",
+      "description": "Overlapping avatars that fan apart on hover with name tooltips; extras collapse into a +N list.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/avatar-stack.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "segmented-progress",
+      "type": "registry:ui",
+      "title": "Segmented progress",
+      "description": "A progress bar split into segments that light up in turn; can auto-advance like stories, pausing on hover.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/segmented-progress.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "keyboard-shortcut",
+      "type": "registry:ui",
+      "title": "Keyboard shortcut",
+      "description": "Keys that press down for real when you hold them, and fire onTrigger when the combo is down.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/keyboard-shortcut.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "rating-bars",
+      "type": "registry:ui",
+      "title": "Rating bars",
+      "description": "A review summary: average with fractional stars and bars per level that grow in and filter reviews.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/rating-bars.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sparkline-card",
+      "type": "registry:ui",
+      "title": "Sparkline card",
+      "description": "A metric card with a self-drawing sparkline and delta badge; hover reads any point.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/sparkline-card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "chip-group",
+      "type": "registry:ui",
+      "title": "Chip group",
+      "description": "Selectable chips that grow a tick when picked; single mode glides; a max shakes extra picks.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/chip-group.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "expanding-search",
+      "type": "registry:ui",
+      "title": "Expanding search",
+      "description": "A search icon that grows into a field (or press /) with recent searches you can remove.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/expanding-search.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "announcement-bar",
+      "type": "registry:ui",
+      "title": "Announcement bar",
+      "description": "Rotating site messages with a vertical slide and shimmer; closing folds the bar away.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/announcement-bar.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "scroll-progress",
+      "type": "registry:ui",
+      "title": "Scroll progress",
+      "description": "A reading progress bar plus a back-to-top button whose ring fills as you scroll.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/scroll-progress.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "text-reveal",
+      "type": "registry:ui",
+      "title": "Text reveal",
+      "description": "A statement that lights up word by word as you scroll through it.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/text-reveal.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "image-stack",
+      "type": "registry:ui",
+      "title": "Image stack",
+      "description": "A messy photo pile that fans out on hover; click a photo to bring it to the top.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/image-stack.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "variant-picker",
+      "type": "registry:ui",
+      "title": "Variant picker",
+      "description": "Shop options: colour swatches with a gliding ring and rolling name, sizes with sold-out strikes and low-stock notes.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/variant-picker.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "progress-circle",
+      "type": "registry:ui",
+      "title": "Progress circle",
+      "description": "A ring meter whose percentage counts up and colour changes by threshold.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/progress-circle.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "timeline",
+      "type": "registry:ui",
+      "title": "Timeline",
+      "description": "A vertical timeline for changelogs: dots pop and entries slide in, long ones fold open.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/timeline.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "message-bubble",
+      "type": "registry:ui",
+      "title": "Message bubble",
+      "description": "A chat bubble with long-press reactions that pop onto the corner and read receipts that turn blue.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/message-bubble.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "cookie-consent",
+      "type": "registry:ui",
+      "title": "Cookie consent",
+      "description": "A fair cookie banner: Reject as easy as Accept, and Customise grows into per-category switches.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/cookie-consent.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "pricing-toggle",
+      "type": "registry:ui",
+      "title": "Pricing toggle",
+      "description": "Monthly / yearly switch with a sliding pill, a bouncing savings badge and an arrow doodle.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/pricing-toggle.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "color-swatch",
+      "type": "registry:ui",
+      "title": "Color swatch",
+      "description": "Colour swatches that grow when picked, widen on hover to name themselves, and copy their value.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/color-swatch.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
       "name": "navbar-01",
       "type": "registry:block",
       "title": "Navbar",
@@ -2793,6 +3135,108 @@
           "path": "registry/kinema/sections/comments-01.tsx",
           "type": "registry:component",
           "target": "components/sections/comments-01.tsx"
+        }
+      ]
+    },
+    {
+      "name": "announcement-01",
+      "type": "registry:block",
+      "title": "Site header kit",
+      "description": "Rotating announcement bar, nav with expanding search, and a fair cookie banner.",
+      "categories": [
+        "marketing"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/announcement-bar.json",
+        "https://kinemaui.com/r/cookie-consent.json",
+        "https://kinemaui.com/r/expanding-search.json",
+        "https://kinemaui.com/r/toast.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/announcement-01.tsx",
+          "type": "registry:component",
+          "target": "components/sections/announcement-01.tsx"
+        }
+      ]
+    },
+    {
+      "name": "changelog-02",
+      "type": "registry:block",
+      "title": "Filterable changelog",
+      "description": "Filter by type with chips; entries on a timeline that fold open.",
+      "categories": [
+        "marketing"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/timeline.json",
+        "https://kinemaui.com/r/chip-group.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/changelog-02.tsx",
+          "type": "registry:component",
+          "target": "components/sections/changelog-02.tsx"
+        }
+      ]
+    },
+    {
+      "name": "reviews-01",
+      "type": "registry:block",
+      "title": "Product reviews",
+      "description": "Rating summary whose bars filter the reviews, with helpful votes.",
+      "categories": [
+        "marketing"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/rating-bars.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/reviews-01.tsx",
+          "type": "registry:component",
+          "target": "components/sections/reviews-01.tsx"
+        }
+      ]
+    },
+    {
+      "name": "article-01",
+      "type": "registry:block",
+      "title": "Long-read article",
+      "description": "Reading progress, back-to-top ring, a word-by-word reveal and contributor avatars.",
+      "categories": [
+        "marketing"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/scroll-progress.json",
+        "https://kinemaui.com/r/text-reveal.json",
+        "https://kinemaui.com/r/avatar-stack.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/article-01.tsx",
+          "type": "registry:component",
+          "target": "components/sections/article-01.tsx"
         }
       ]
     },
