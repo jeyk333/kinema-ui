@@ -1543,6 +1543,386 @@
       ]
     },
     {
+      "name": "date-range-picker",
+      "type": "registry:ui",
+      "title": "Date range picker",
+      "description": "Two months side by side; the range follows your pointer while choosing, endpoints glide, and presets jump to common ranges.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/date-range-picker.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "markdown-editor",
+      "type": "registry:ui",
+      "title": "Markdown editor",
+      "description": "Write on the left, preview on the right. Toolbar and shortcuts wrap the selection; switch between write, split and preview.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/markdown-editor.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "form-wizard",
+      "type": "registry:ui",
+      "title": "Form wizard",
+      "description": "Multi-step form: steps slide the way you travel, the progress line fills, done steps tick, and failed checks shake with a message.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/form-wizard.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "dual-range-slider",
+      "type": "registry:ui",
+      "title": "Dual range slider",
+      "description": "Two thumbs for a min and max with value bubbles that grow while dragging; thumbs push instead of crossing.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/dual-range-slider.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "currency-converter",
+      "type": "registry:ui",
+      "title": "Currency converter",
+      "description": "Type an amount and the result rolls digit by digit; the swap button spins as the rows trade places.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/currency-converter.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "phone-input",
+      "type": "registry:ui",
+      "title": "Phone input",
+      "description": "Phone field with a searchable country list; the number formats as you type, the flag flips, and a tick pops when complete.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/phone-input.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "faceted-filter",
+      "type": "registry:ui",
+      "title": "Faceted filter",
+      "description": "Filter chips like an issue tracker: facets open checklists with counts, picks pop in as chips with +N overflow.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/faceted-filter.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "inline-edit",
+      "type": "registry:ui",
+      "title": "Inline edit",
+      "description": "Text that becomes a field on click. Enter saves with a tick, Escape restores, async saves spin and failures shake.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/inline-edit.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "day-night-toggle",
+      "type": "registry:ui",
+      "title": "Day night toggle",
+      "description": "A theme switch that is a tiny sky: the sun rolls into a moon, clouds drift off, stars twinkle in.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/day-night-toggle.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "copy-button",
+      "type": "registry:ui",
+      "title": "Copy button",
+      "description": "Copies text; the icon morphs into a tick, sparks burst and the label rolls to Copied.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/copy-button.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "countdown",
+      "type": "registry:ui",
+      "title": "Countdown",
+      "description": "Counts down to a date; digits drop in as they change and a ring under each unit drains.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/countdown.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "upload-queue",
+      "type": "registry:ui",
+      "title": "Upload queue",
+      "description": "Uploads in flight: bars fill on springs, finished rows flash and tick, failures offer Retry; pause, resume or cancel each.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/upload-queue.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "activity-rings",
+      "type": "registry:ui",
+      "title": "Activity rings",
+      "description": "Concentric rings like a fitness watch; they wind up on view and lap past full when you beat the goal.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/activity-rings.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "citation-hover",
+      "type": "registry:ui",
+      "title": "Citation hover",
+      "description": "Numbered citation chips for AI answers; hover or focus opens a source card with site, title and snippet.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/citation-hover.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "slash-command",
+      "type": "registry:ui",
+      "title": "Slash command",
+      "description": "Type / for a menu at the caret that filters as you type; Enter inserts the snippet.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/slash-command.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "uptime-bars",
+      "type": "registry:ui",
+      "title": "Uptime bars",
+      "description": "A status-page strip of daily bars coloured by uptime; hover or arrow through to read each day and incident.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/uptime-bars.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "circular-text",
+      "type": "registry:ui",
+      "title": "Circular text",
+      "description": "Text around a slowly turning circle; hover speeds it up, drag spins it with momentum, the centre holds anything.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/circular-text.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "booking-slots",
+      "type": "registry:ui",
+      "title": "Booking slots",
+      "description": "Pick a day from a sliding strip, then a time; the pill glides and the chosen slot grows a Confirm button.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/booking-slots.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "mood-slider",
+      "type": "registry:ui",
+      "title": "Mood slider",
+      "description": "A five-step feedback slider whose face frowns, smiles and changes colour as you drag.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/mood-slider.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "bottom-tab-bar",
+      "type": "registry:ui",
+      "title": "Bottom tab bar",
+      "description": "Phone-style tab bar: the active tab grows a pill with its label, icons hop and badges pop.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/bottom-tab-bar.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
       "name": "navbar-01",
       "type": "registry:block",
       "title": "Navbar",
@@ -2069,6 +2449,350 @@
           "path": "registry/kinema/sections/chat-02.tsx",
           "type": "registry:component",
           "target": "components/sections/chat-02.tsx"
+        }
+      ]
+    },
+    {
+      "name": "hero-05",
+      "type": "registry:block",
+      "title": "Launch countdown hero",
+      "description": "A big countdown with draining rings and a waitlist form that turns into your place in line.",
+      "categories": [
+        "marketing"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/button.json",
+        "https://kinemaui.com/r/countdown.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/hero-05.tsx",
+          "type": "registry:component",
+          "target": "components/sections/hero-05.tsx"
+        }
+      ]
+    },
+    {
+      "name": "features-04",
+      "type": "registry:block",
+      "title": "Playable features",
+      "description": "A feature grid where every card is a working control: theme sky, copy burst, mood face and rings.",
+      "categories": [
+        "marketing"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/copy-button.json",
+        "https://kinemaui.com/r/day-night-toggle.json",
+        "https://kinemaui.com/r/mood-slider.json",
+        "https://kinemaui.com/r/activity-rings.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/features-04.tsx",
+          "type": "registry:component",
+          "target": "components/sections/features-04.tsx"
+        }
+      ]
+    },
+    {
+      "name": "pricing-04",
+      "type": "registry:block",
+      "title": "Seat-based pricing",
+      "description": "Drag for team size, switch currency and billing; the price rolls to match.",
+      "categories": [
+        "marketing"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/pricing-04.tsx",
+          "type": "registry:component",
+          "target": "components/sections/pricing-04.tsx"
+        }
+      ]
+    },
+    {
+      "name": "stats-03",
+      "type": "registry:block",
+      "title": "Goal rings",
+      "description": "Quarterly goals as watch-style rings beside plain numbers.",
+      "categories": [
+        "marketing"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/activity-rings.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/stats-03.tsx",
+          "type": "registry:component",
+          "target": "components/sections/stats-03.tsx"
+        }
+      ]
+    },
+    {
+      "name": "cta-03",
+      "type": "registry:block",
+      "title": "Install command",
+      "description": "A copyable install command with a package manager switch and a terminal that plays it.",
+      "categories": [
+        "marketing"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/copy-button.json",
+        "https://kinemaui.com/r/terminal.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/cta-03.tsx",
+          "type": "registry:component",
+          "target": "components/sections/cta-03.tsx"
+        }
+      ]
+    },
+    {
+      "name": "steps-01",
+      "type": "registry:block",
+      "title": "How it works",
+      "description": "Steps along a line that fills as you scroll, each dot lighting up in turn.",
+      "categories": [
+        "marketing"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/steps-01.tsx",
+          "type": "registry:component",
+          "target": "components/sections/steps-01.tsx"
+        }
+      ]
+    },
+    {
+      "name": "logo-cloud-02",
+      "type": "registry:block",
+      "title": "Badge logo cloud",
+      "description": "A spinning circular badge you can fling, beside a wordmark grid that brightens on hover.",
+      "categories": [
+        "marketing"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/circular-text.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/logo-cloud-02.tsx",
+          "type": "registry:component",
+          "target": "components/sections/logo-cloud-02.tsx"
+        }
+      ]
+    },
+    {
+      "name": "status-01",
+      "type": "registry:block",
+      "title": "Status block",
+      "description": "Overall state, 90 days of uptime per service and incidents that fold open.",
+      "categories": [
+        "app-ui"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/uptime-bars.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/status-01.tsx",
+          "type": "registry:component",
+          "target": "components/sections/status-01.tsx"
+        }
+      ]
+    },
+    {
+      "name": "booking-01",
+      "type": "registry:block",
+      "title": "Booking",
+      "description": "Host card with a day strip and time slots, and a confirmation that slides in.",
+      "categories": [
+        "app-ui"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/booking-slots.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/booking-01.tsx",
+          "type": "registry:component",
+          "target": "components/sections/booking-01.tsx"
+        }
+      ]
+    },
+    {
+      "name": "sign-up-02",
+      "type": "registry:block",
+      "title": "Sign-up wizard",
+      "description": "Three-step sign-up with sliding steps, shaking checks and a phone field.",
+      "categories": [
+        "auth"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/form-wizard.json",
+        "https://kinemaui.com/r/phone-input.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/sign-up-02.tsx",
+          "type": "registry:component",
+          "target": "components/sections/sign-up-02.tsx"
+        }
+      ]
+    },
+    {
+      "name": "profile-01",
+      "type": "registry:block",
+      "title": "Edit-in-place profile",
+      "description": "Click any value to edit; Enter saves with a tick and a taken username shakes.",
+      "categories": [
+        "app-ui"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/inline-edit.json",
+        "https://kinemaui.com/r/copy-button.json",
+        "https://kinemaui.com/r/toast.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/profile-01.tsx",
+          "type": "registry:component",
+          "target": "components/sections/profile-01.tsx"
+        }
+      ]
+    },
+    {
+      "name": "search-results-01",
+      "type": "registry:block",
+      "title": "Shop results",
+      "description": "Filter chips and a price range; product cards reflow on springs.",
+      "categories": [
+        "app-ui"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/faceted-filter.json",
+        "https://kinemaui.com/r/dual-range-slider.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/search-results-01.tsx",
+          "type": "registry:component",
+          "target": "components/sections/search-results-01.tsx"
+        }
+      ]
+    },
+    {
+      "name": "upload-01",
+      "type": "registry:block",
+      "title": "Upload area",
+      "description": "A drop zone that leans toward your file and a live queue that pauses and retries.",
+      "categories": [
+        "app-ui"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/upload-queue.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/upload-01.tsx",
+          "type": "registry:component",
+          "target": "components/sections/upload-01.tsx"
+        }
+      ]
+    },
+    {
+      "name": "comments-01",
+      "type": "registry:block",
+      "title": "Comment thread",
+      "description": "Like with a heart pop, reply inline, and new comments slide into place.",
+      "categories": [
+        "app-ui"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/button.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/comments-01.tsx",
+          "type": "registry:component",
+          "target": "components/sections/comments-01.tsx"
         }
       ]
     },
