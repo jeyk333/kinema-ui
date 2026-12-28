@@ -2835,6 +2835,136 @@
       ]
     },
     {
+      "name": "avatar-upload",
+      "type": "registry:ui",
+      "title": "Avatar upload",
+      "description": "A profile photo picker with drop support, an upload ring round the avatar and a bloom-in reveal.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/avatar-upload.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "morph-switch",
+      "type": "registry:ui",
+      "title": "Morph switch",
+      "description": "A switch whose thumb squashes and stretches as it moves, with a cross that morphs into a tick.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/morph-switch.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "count-up",
+      "type": "registry:ui",
+      "title": "Count up",
+      "description": "A number that counts up with an ease-out the first time it scrolls into view.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/count-up.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "share-menu",
+      "type": "registry:ui",
+      "title": "Share menu",
+      "description": "A share button that fans out X, LinkedIn, email and Copy link, or opens the native sheet on phones.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/share-menu.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "feedback-widget",
+      "type": "registry:ui",
+      "title": "Feedback widget",
+      "description": "A Feedback pill that morphs into a rating card, then a thank-you.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/feedback-widget.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "back-to-top",
+      "type": "registry:ui",
+      "title": "Back to top",
+      "description": "A button that appears after you scroll, with a reading-progress ring.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/back-to-top.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "notification-badge",
+      "type": "registry:ui",
+      "title": "Notification badge",
+      "description": "A count badge that pops, bumps and rolls its digits, with 99+ and an optional pulse.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/ui/notification-badge.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
       "name": "navbar-01",
       "type": "registry:block",
       "title": "Navbar",
@@ -3833,6 +3963,135 @@
           "path": "registry/kinema/sections/onboarding-02.tsx",
           "type": "registry:component",
           "target": "components/sections/onboarding-02.tsx"
+        }
+      ]
+    },
+    {
+      "name": "hero-12",
+      "type": "registry:block",
+      "title": "Rotating word hero",
+      "description": "A rotating headline word on a soft aurora with a counting proof line.",
+      "categories": [
+        "marketing"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/aurora-background.json",
+        "https://kinemaui.com/r/button.json",
+        "https://kinemaui.com/r/count-up.json",
+        "https://kinemaui.com/r/word-rotate.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/hero-12.tsx",
+          "type": "registry:component",
+          "target": "components/sections/hero-12.tsx"
+        }
+      ]
+    },
+    {
+      "name": "stats-05",
+      "type": "registry:block",
+      "title": "Counting stats",
+      "description": "A stats strip that counts up on scroll.",
+      "categories": [
+        "marketing"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/count-up.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/stats-05.tsx",
+          "type": "registry:component",
+          "target": "components/sections/stats-05.tsx"
+        }
+      ]
+    },
+    {
+      "name": "footer-03",
+      "type": "registry:block",
+      "title": "Newsletter footer",
+      "description": "Newsletter signup, link columns, share menu and back to top.",
+      "categories": [
+        "marketing"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/back-to-top.json",
+        "https://kinemaui.com/r/button.json",
+        "https://kinemaui.com/r/share-menu.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/footer-03.tsx",
+          "type": "registry:component",
+          "target": "components/sections/footer-03.tsx"
+        }
+      ]
+    },
+    {
+      "name": "settings-02",
+      "type": "registry:block",
+      "title": "Account preferences",
+      "description": "Photo upload, display name and morphing switches.",
+      "categories": [
+        "app-ui"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/avatar-upload.json",
+        "https://kinemaui.com/r/button.json",
+        "https://kinemaui.com/r/morph-switch.json",
+        "https://kinemaui.com/r/toast.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/settings-02.tsx",
+          "type": "registry:component",
+          "target": "components/sections/settings-02.tsx"
+        }
+      ]
+    },
+    {
+      "name": "faq-03",
+      "type": "registry:block",
+      "title": "FAQ with feedback",
+      "description": "An FAQ with a floating feedback pill.",
+      "categories": [
+        "marketing"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://kinemaui.com/r/kinema-base.json",
+        "https://kinemaui.com/r/accordion.json",
+        "https://kinemaui.com/r/feedback-widget.json"
+      ],
+      "files": [
+        {
+          "path": "registry/kinema/sections/faq-03.tsx",
+          "type": "registry:component",
+          "target": "components/sections/faq-03.tsx"
         }
       ]
     },
