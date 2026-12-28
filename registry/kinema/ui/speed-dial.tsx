@@ -1,9 +1,10 @@
 "use client";
 
 import * as React from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import { Plus } from "lucide-react";
 
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 export type DialAction = { id: string; label: string; icon: React.ReactNode; onSelect?: () => void };

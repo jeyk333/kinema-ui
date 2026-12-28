@@ -1,7 +1,8 @@
 "use client";
 
 import * as React from "react";
-import { motion, useReducedMotion, useScroll, useSpring } from "motion/react";
+import { motion, useScroll, useSpring } from "motion/react";
+import { useReducedMotion } from "@/lib/motion";
 
 const STEPS = [
   { t: "Connect your repo", d: "Pick a GitHub repository. We read the code, never write to it." },

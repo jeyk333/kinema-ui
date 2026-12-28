@@ -1,9 +1,10 @@
 "use client";
 
 import * as React from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import { FileCode, FileImage, FileSpreadsheet, FileText, Music, Video, X } from "lucide-react";
 
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 export type Attachment = { id: string; name: string; size: number; progress?: number; preview?: string };

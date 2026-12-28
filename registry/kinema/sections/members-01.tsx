@@ -1,13 +1,14 @@
 "use client";
 
 import * as React from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import { MoreHorizontal, UserPlus } from "lucide-react";
 
 import { Button } from "@/registry/kinema/ui/button";
 import { TagInput } from "@/registry/kinema/ui/tag-input";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/registry/kinema/ui/select";
 import { toast } from "@/registry/kinema/ui/toast";
+import { useReducedMotion } from "@/lib/motion";
 
 type M = { email: string; name: string; role: string; pending?: boolean };
 const START: M[] = [

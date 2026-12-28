@@ -1,10 +1,11 @@
 "use client";
 
 import * as React from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import { CalendarCheck, Clock, Video } from "lucide-react";
 
 import { BookingSlots, type Slot } from "@/registry/kinema/ui/booking-slots";
+import { useReducedMotion } from "@/lib/motion";
 
 const TIMES = ["9:00", "9:30", "10:00", "11:00", "13:30", "14:00", "15:00", "16:30", "17:00"];
 const slotsFor = (iso: string): Slot[] => {

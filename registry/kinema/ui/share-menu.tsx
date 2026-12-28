@@ -1,9 +1,10 @@
 "use client";
 
 import * as React from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import { Check, Link2, Mail, Share2 } from "lucide-react";
 
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 const X = () => <svg viewBox="0 0 24 24" className="size-4" fill="currentColor" aria-hidden="true"><path d="M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.48 21H2.4l7.17-8.2L2 3h6.33l4.37 5.77L17.75 3Zm-1.08 16.2h1.7L7.4 4.73H5.58L16.67 19.2Z" /></svg>;
@@ -42,7 +43,7 @@ function ShareMenu({ url, title = "", native = true, className }: { url: string;
               </motion.li>
             ))}
             <motion.li variants={{ h: { opacity: 0, x: -12, scale: 0.6 }, s: { opacity: 1, x: 0, scale: 1 } }} transition={{ type: "spring", visualDuration: 0.3, bounce: 0.4 }}>
-              <button type="button" aria-label={copied ? "Link copied" : "Copy link"} onClick={copy} className={cn(btn, copied && "border-emerald-500 text-emerald-600")}>
+              <button type="button" aria-label={copied ? "Link copied" : "Copy link"} onClick={copy} className={cn(btn, copied && "border-emerald-500 text-emerald-700")}>
                 <AnimatePresence mode="popLayout" initial={false}><motion.span key={String(copied)} initial={reduce ? false : { scale: 0, rotate: -90 }} animate={{ scale: 1, rotate: 0 }} exit={{ scale: 0 }}>{copied ? <Check className="size-4" /> : <Link2 className="size-4" />}</motion.span></AnimatePresence>
               </button>
             </motion.li>

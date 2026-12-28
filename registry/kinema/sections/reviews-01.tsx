@@ -1,10 +1,11 @@
 "use client";
 
 import * as React from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import { Star, ThumbsUp } from "lucide-react";
 
 import { RatingBars } from "@/registry/kinema/ui/rating-bars";
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 const REVIEWS = [
@@ -34,7 +35,7 @@ export function Reviews01() {
             const v = voted.includes(r.id);
             return (
               <motion.li key={r.id} layout initial={reduce ? false : { opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, scale: 0.97 }} className="rounded-2xl border bg-card p-5">
-                <div className="flex items-center gap-1" aria-label={`${r.stars} stars`}>{Array.from({ length: 5 }, (_, i) => <Star key={i} className={cn("size-4", i < r.stars ? "text-amber-400" : "text-muted-foreground/30")} fill="currentColor" strokeWidth={0} />)}</div>
+                <div className="flex items-center gap-1" role="img" aria-label={`${r.stars} stars`}>{Array.from({ length: 5 }, (_, i) => <Star key={i} className={cn("size-4", i < r.stars ? "text-amber-400" : "text-muted-foreground/30")} fill="currentColor" strokeWidth={0} />)}</div>
                 <p className="mt-2 font-semibold">{r.title}</p>
                 <p className="mt-1 text-sm text-muted-foreground">{r.body}</p>
                 <div className="mt-3 flex items-center justify-between text-xs text-muted-foreground">

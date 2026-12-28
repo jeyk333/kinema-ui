@@ -1,8 +1,9 @@
 "use client";
 
 import * as React from "react";
-import { motion, useMotionValue, useReducedMotion, useSpring, useTransform, animate } from "motion/react";
+import { motion, useMotionValue, useSpring, useTransform, animate } from "motion/react";
 
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 /**
@@ -30,11 +31,11 @@ function FlipCard({ front, back, flipped: flippedProp, defaultFlipped = false, o
   return (
     <div data-slot="flip-card" className={cn("[perspective:1100px]", className)} style={{ width, maxWidth: "100%", height }}>
       <motion.div
-        role="button"
+        role="group"
         tabIndex={0}
-        aria-pressed={flipped}
-        aria-label={flipped ? "Show front" : "Show back"}
-        onKeyDown={(e) => (e.key === "Enter" || e.key === " ") && (e.preventDefault(), set(!flipped))}
+        aria-roledescription="flip card"
+        aria-label={flipped ? "Back side showing. Press Enter to flip" : "Front side showing. Press Enter to flip"}
+        onKeyDown={(e) => e.target === e.currentTarget && (e.key === "Enter" || e.key === " ") && (e.preventDefault(), set(!flipped))}
         onPointerDown={(e) => { e.currentTarget.setPointerCapture(e.pointerId); start.current = { x: e.clientX, r: rot.get(), moved: false }; }}
         onPointerMove={(e) => {
           const s = start.current;
@@ -56,8 +57,8 @@ function FlipCard({ front, back, flipped: flippedProp, defaultFlipped = false, o
         className="relative size-full cursor-grab touch-pan-y rounded-2xl outline-none select-none focus-visible:ring-[3px] focus-visible:ring-ring/40 active:cursor-grabbing"
         style={reduce ? undefined : { rotateY: spring, rotateZ: tilt, transformStyle: "preserve-3d" }}
       >
-        <div className={face} style={reduce ? { opacity: flipped ? 0 : 1, transition: "opacity .25s" } : undefined} aria-hidden={flipped}>{front}</div>
-        <div className={face} style={reduce ? { opacity: flipped ? 1 : 0, transition: "opacity .25s" } : { transform: "rotateY(180deg)" }} aria-hidden={!flipped}>{back}</div>
+        <div className={face} style={reduce ? { opacity: flipped ? 0 : 1, transition: "opacity .25s" } : undefined} aria-hidden={flipped} inert={flipped || undefined}>{front}</div>
+        <div className={face} style={reduce ? { opacity: flipped ? 1 : 0, transition: "opacity .25s" } : { transform: "rotateY(180deg)" }} aria-hidden={!flipped} inert={!flipped || undefined}>{back}</div>
       </motion.div>
     </div>
   );

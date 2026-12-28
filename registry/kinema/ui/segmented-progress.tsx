@@ -1,8 +1,9 @@
 "use client";
 
 import * as React from "react";
-import { motion, useReducedMotion } from "motion/react";
+import { motion } from "motion/react";
 
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 /**
@@ -10,7 +11,7 @@ import { cn } from "@/lib/utils";
  * segments light up one after another, the current one fills smoothly, and
  * it can auto-advance on a timer (pause on hover) for stories and tours.
  */
-function SegmentedProgress({ segments, value: valueProp, defaultValue = 0, onValueChange, duration = 0, labels, className }: { segments: number; value?: number; defaultValue?: number; onValueChange?: (i: number) => void; /** ms per segment to auto-advance; 0 = off. */ duration?: number; labels?: string[]; className?: string }) {
+function SegmentedProgress({ label = "Progress", segments, value: valueProp, defaultValue = 0, onValueChange, duration = 0, labels, className }: { label?: string; segments: number; value?: number; defaultValue?: number; onValueChange?: (i: number) => void; /** ms per segment to auto-advance; 0 = off. */ duration?: number; labels?: string[]; className?: string }) {
   const reduce = useReducedMotion();
   const [inner, setInner] = React.useState(defaultValue);
   const value = valueProp ?? inner;
@@ -25,7 +26,8 @@ function SegmentedProgress({ segments, value: valueProp, defaultValue = 0, onVal
 
   return (
     <div data-slot="segmented-progress" className={cn("grid gap-2", className)} onPointerEnter={() => setPaused(true)} onPointerLeave={() => setPaused(false)}>
-      <div role="progressbar" aria-valuemin={0} aria-valuemax={segments} aria-valuenow={value} aria-valuetext={labels?.[Math.min(value, segments - 1)] ? `${value} of ${segments}: ${labels[Math.min(value, segments - 1)]}` : `${value} of ${segments}`} className="flex gap-1.5">
+      <span role="progressbar" aria-label={label} aria-valuemin={0} aria-valuemax={segments} aria-valuenow={value} aria-valuetext={labels?.[Math.min(value, segments - 1)] ? `${value} of ${segments}: ${labels[Math.min(value, segments - 1)]}` : `${value} of ${segments}`} className="sr-only" />
+      <div className="flex gap-1.5">
         {Array.from({ length: segments }, (_, i) => {
           const done = i < value;
           const current = i === value && duration > 0;

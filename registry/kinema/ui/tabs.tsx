@@ -87,7 +87,7 @@ function TabsTrigger({ className, value, children, ...props }: React.ComponentPr
       className={cn(
         "relative z-0 inline-flex h-full items-center justify-center gap-1.5 whitespace-nowrap rounded-md px-3 text-sm font-medium outline-none transition-colors duration-200",
         "text-muted-foreground hover:text-foreground data-[state=active]:text-foreground",
-        "focus-visible:ring-[3px] focus-visible:ring-ring/30 disabled:pointer-events-none disabled:opacity-50",
+        "focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50",
         className
       )}
       {...props}

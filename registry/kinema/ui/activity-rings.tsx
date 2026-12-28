@@ -1,8 +1,9 @@
 "use client";
 
 import * as React from "react";
-import { motion, useInView, useReducedMotion } from "motion/react";
+import { motion, useInView } from "motion/react";
 
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 export type Ring = { id: string; label: string; value: number; goal: number; color: string; unit?: string };

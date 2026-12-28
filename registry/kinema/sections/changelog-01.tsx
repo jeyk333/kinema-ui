@@ -1,7 +1,8 @@
 "use client";
 
 import * as React from "react";
-import { motion, useReducedMotion } from "motion/react";
+import { motion } from "motion/react";
+import { useReducedMotion } from "@/lib/motion";
 
 const ENTRIES = [
   { v: "2.4", date: "Dec 18", tag: "New", title: "Timelines you can drag", body: "Move whole projects by dragging their bar. Dependencies follow along." },

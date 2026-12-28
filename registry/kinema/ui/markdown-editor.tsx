@@ -1,9 +1,10 @@
 "use client";
 
 import * as React from "react";
-import { motion, useReducedMotion } from "motion/react";
+import { motion } from "motion/react";
 import { Bold, Code, Heading2, Italic, List, Quote } from "lucide-react";
 
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -26,7 +27,7 @@ export function renderMarkdown(md: string) {
       i++;
       while (i < lines.length && !lines[i].startsWith("```")) buf.push(lines[i++]);
       i++;
-      out.push(`<pre class="overflow-x-auto rounded-lg bg-muted p-3 font-mono text-xs"><code>${esc(buf.join("\n"))}</code></pre>`);
+      out.push(`<pre tabindex="0" class="overflow-x-auto rounded-lg bg-muted p-3 font-mono text-xs"><code>${esc(buf.join("\n"))}</code></pre>`);
       continue;
     }
     const h = /^(#{1,3})\s+(.*)/.exec(l);

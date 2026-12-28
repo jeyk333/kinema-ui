@@ -1,9 +1,10 @@
 "use client";
 
 import * as React from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import { Check, FileText, Image as ImageIcon, Pause, Play, RotateCcw, X } from "lucide-react";
 
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 export type UploadItem = { id: string; name: string; size: number; progress: number; status: "uploading" | "paused" | "done" | "error" };
@@ -76,7 +77,7 @@ function UploadQueue({ items: itemsProp, simulate = false, onRetry, onCancel, on
                   </div>
                   <div className="flex items-center gap-0.5">
                     {ok ? (
-                      <motion.span initial={reduce ? false : { scale: 0, rotate: -60 }} animate={{ scale: 1, rotate: 0 }} transition={{ type: "spring", bounce: 0.5 }} className="grid size-7 place-items-center rounded-full bg-emerald-500 text-white" aria-label="Uploaded"><Check className="size-3.5" strokeWidth={3} /></motion.span>
+                      <motion.span role="img" initial={reduce ? false : { scale: 0, rotate: -60 }} animate={{ scale: 1, rotate: 0 }} transition={{ type: "spring", bounce: 0.5 }} className="grid size-7 place-items-center rounded-full bg-emerald-500 text-white" aria-label="Uploaded"><Check className="size-3.5" strokeWidth={3} /></motion.span>
                     ) : err ? (
                       <button type="button" aria-label={`Retry ${it.name}`} onClick={() => { onRetry?.(it.id); if (simulate) update(it.id, (i) => ({ ...i, name: i.name.replace("fail", "ok"), status: "uploading" })); }} className="grid size-7 place-items-center rounded-md outline-none hover:bg-accent focus-visible:ring-2 focus-visible:ring-ring"><RotateCcw className="size-3.5" /></button>
                     ) : (

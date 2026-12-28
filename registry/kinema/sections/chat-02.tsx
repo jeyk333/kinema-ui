@@ -1,10 +1,11 @@
 "use client";
 
 import * as React from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import { MessageCircle, Send, X } from "lucide-react";
 
 import { TypingIndicator } from "@/registry/kinema/ui/typing-indicator";
+import { useReducedMotion } from "@/lib/motion";
 
 type Msg = { from: "me" | "them"; text: string };
 const REPLIES = ["Happy to help! Could you tell me a little more?", "Got it. I've passed that to the team and we'll email you shortly.", "Thanks! Anything else I can do?"];

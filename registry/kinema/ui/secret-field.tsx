@@ -1,9 +1,10 @@
 "use client";
 
 import * as React from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import { Check, Copy, Eye, EyeOff, RefreshCw } from "lucide-react";
 
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 /**
@@ -33,7 +34,7 @@ function SecretField({ value, label = "API key", onRegenerate, className }: { va
         <input id={id} readOnly value={text} className="h-full min-w-0 flex-1 bg-transparent font-mono text-sm tracking-tight outline-none" onFocus={(e) => show && e.currentTarget.select()} />
         <button type="button" aria-label={show ? "Hide" : "Reveal"} aria-pressed={show} onClick={() => setShow((s) => !s)} className={btn}>{show ? <EyeOff className="size-4" /> : <Eye className="size-4" />}</button>
         <button type="button" aria-label={copied ? "Copied" : "Copy"} onClick={copy} className={btn}>
-          <AnimatePresence mode="popLayout" initial={false}><motion.span key={String(copied)} initial={reduce ? false : { scale: 0 }} animate={{ scale: 1 }} exit={{ scale: 0 }}>{copied ? <Check className="size-4 text-emerald-600" /> : <Copy className="size-4" />}</motion.span></AnimatePresence>
+          <AnimatePresence mode="popLayout" initial={false}><motion.span key={String(copied)} initial={reduce ? false : { scale: 0 }} animate={{ scale: 1 }} exit={{ scale: 0 }}>{copied ? <Check className="size-4 text-emerald-700" /> : <Copy className="size-4" />}</motion.span></AnimatePresence>
         </button>
         {onRegenerate && <motion.button type="button" aria-label="Regenerate" onClick={() => { onRegenerate(); }} whileTap={reduce ? undefined : { rotate: 180 }} className={btn}><RefreshCw className="size-4" /></motion.button>}
       </div>

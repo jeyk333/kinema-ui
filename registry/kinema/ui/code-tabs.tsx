@@ -1,9 +1,10 @@
 "use client";
 
 import * as React from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import { Check, Copy } from "lucide-react";
 
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 export type CodeTab = { id: string; label: string; code: string; highlight?: number[] };
@@ -45,7 +46,7 @@ function CodeTabs({ tabs, storageKey, title, className }: { tabs: CodeTab[]; sto
         </button>
       </div>
       <AnimatePresence mode="wait" initial={false}>
-        <motion.pre key={tab.id} role="tabpanel" initial={reduce ? false : { opacity: 0, y: 4 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -4 }} transition={{ duration: 0.15 }} className="overflow-x-auto py-3 font-mono text-[13px] leading-6">
+        <motion.pre key={tab.id} role="tabpanel" tabIndex={0} initial={reduce ? false : { opacity: 0, y: 4 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -4 }} transition={{ duration: 0.15 }} className="overflow-x-auto py-3 font-mono text-[13px] leading-6">
           {tab.code.split("\n").map((l, i) => (
             <div key={i} className={cn("flex px-4", tab.highlight?.includes(i + 1) && "border-l-2 border-sky-400 bg-sky-400/10 pl-[14px]")}>
               <span className="mr-4 w-5 shrink-0 select-none text-right text-neutral-600">{i + 1}</span>

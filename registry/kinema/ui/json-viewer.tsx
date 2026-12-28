@@ -1,8 +1,9 @@
 "use client";
 
 import * as React from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 type Json = string | number | boolean | null | Json[] | { [k: string]: Json };
@@ -57,7 +58,7 @@ function Node({ k, v, path, depth, open: openDepth, q, matches, onCopy }: { k: s
   const hit = matches.has(path);
   const key = k !== null && <span className={cn("text-[oklch(0.55_0.15_300)] dark:text-[oklch(0.78_0.12_300)]", hit && "rounded bg-warning/30")}>{/^\d+$/.test(k) ? k : `"${k}"`}<span className="text-muted-foreground">: </span></span>;
   if (!isObj) {
-    const color = typeof v === "string" ? "text-[oklch(0.55_0.13_150)] dark:text-[oklch(0.78_0.13_150)]" : typeof v === "number" ? "text-[oklch(0.6_0.15_50)] dark:text-[oklch(0.8_0.13_60)]" : "text-[oklch(0.55_0.15_250)] dark:text-[oklch(0.75_0.12_250)]";
+    const color = typeof v === "string" ? "text-[oklch(0.55_0.13_150)] dark:text-[oklch(0.78_0.13_150)]" : typeof v === "number" ? "text-[oklch(0.5_0.14_50)] dark:text-[oklch(0.8_0.13_60)]" : "text-[oklch(0.55_0.15_250)] dark:text-[oklch(0.75_0.12_250)]";
     return (
       <div role="treeitem" aria-selected={false} style={{ paddingLeft: depth * 16 + 18 }}>
         {key}

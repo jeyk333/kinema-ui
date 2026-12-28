@@ -1,10 +1,11 @@
 "use client";
 
 import * as React from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 
 import { FacetedFilter, type Filters } from "@/registry/kinema/ui/faceted-filter";
 import { DualRangeSlider } from "@/registry/kinema/ui/dual-range-slider";
+import { useReducedMotion } from "@/lib/motion";
 
 type Item = { id: string; name: string; brand: string; color: string; size: string; price: number; swatch: string };
 const BRANDS = ["Field", "Thread", "North"], COLORS = ["Moss", "Ink", "Sand", "Rust"], SIZES = ["S", "M", "L"];

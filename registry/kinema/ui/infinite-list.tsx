@@ -1,8 +1,9 @@
 "use client";
 
 import * as React from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 /**
@@ -25,7 +26,7 @@ function InfiniteList<T extends { id: string }>({ items, render, hasMore, onLoad
   }, [hasMore, loading, onLoadMore, height]);
 
   return (
-    <div ref={box} data-slot="infinite-list" className={cn(height && "overflow-y-auto", className)} style={height ? { height } : undefined} aria-busy={loading}>
+    <div ref={box} data-slot="infinite-list" tabIndex={height ? 0 : undefined} className={cn(height && "overflow-y-auto", className)} style={height ? { height } : undefined} aria-busy={loading}>
       <ul className="grid gap-2">
         <AnimatePresence initial={false}>
           {items.map((it, i) => (

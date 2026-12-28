@@ -1,11 +1,12 @@
 "use client";
 
 import * as React from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import { Check } from "lucide-react";
 
 import { Button } from "@/registry/kinema/ui/button";
 import { Countdown } from "@/registry/kinema/ui/countdown";
+import { useReducedMotion } from "@/lib/motion";
 
 /** Launch hero: a big countdown with draining rings and a waitlist form that turns into your place in line. */
 export function Hero05() {

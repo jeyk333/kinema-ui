@@ -1,8 +1,9 @@
 "use client";
 
 import * as React from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 type Day = { date: string; count: number };
@@ -103,7 +104,7 @@ function ActivityHeatmap({
             </span>
           ))}
           <div
-            role="grid"
+            role="group"
             aria-label={`${total} ${unit}s in the last ${weeks} weeks`}
             onKeyDown={onKeyDown}
             className="grid grid-flow-col"
@@ -120,8 +121,7 @@ function ActivityHeatmap({
                     cellRefs.current[i] = el;
                   }}
                   type="button"
-                  role="gridcell"
-                  tabIndex={i === focus ? 0 : -1}
+                                    tabIndex={i === focus ? 0 : -1}
                   aria-label={`${c} ${unit}${c === 1 ? "" : "s"} on ${longDate(t)}`}
                   data-slot="activity-heatmap-cell"
                   data-level={level(c)}

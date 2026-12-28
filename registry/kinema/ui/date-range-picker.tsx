@@ -1,9 +1,10 @@
 "use client";
 
 import * as React from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 export type DateRange = { from: Date | null; to: Date | null };
@@ -110,7 +111,7 @@ function DateRangePicker({
         <div className="grid grid-cols-7 text-center text-[11px] text-muted-foreground" aria-hidden="true">
           {["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"].map((d) => <span key={d}>{d}</span>)}
         </div>
-        <div className="grid grid-cols-7 gap-y-1" role="grid" aria-label={monthName(y, m)}>
+        <div className="grid grid-cols-7 gap-y-1" role="group" aria-label={monthName(y, m)}>
           {Array.from({ length: lead }, (_, i) => <span key={"l" + i} />)}
           {days.map((d) => {
             const isStart = same(d, a);

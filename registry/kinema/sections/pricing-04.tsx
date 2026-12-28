@@ -1,10 +1,11 @@
 "use client";
 
 import * as React from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import { Check } from "lucide-react";
 
 import { Button } from "@/registry/kinema/ui/button";
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 const CUR = { USD: { s: "$", r: 1 }, EUR: { s: "€", r: 0.92 }, GBP: { s: "£", r: 0.79 }, INR: { s: "₹", r: 83 } } as const;
@@ -71,7 +72,7 @@ export function Pricing04() {
             <p className="mt-1 flex items-baseline gap-1"><span className="sr-only" aria-live="polite">{CUR[cur].s}{price} per month</span><span className="text-3xl font-semibold" aria-hidden="true">{CUR[cur].s}</span><Price value={price} reduce={reduce} /><span className="text-muted-foreground">/mo</span></p>
             <p className={cn("mt-1 text-xs text-muted-foreground", !yearly && "invisible")}>Billed yearly</p>
           </div>
-          <ul className="grid gap-2 text-sm">{["Unlimited projects", "SSO and audit log", "Priority support"].map((f) => <li key={f} className="flex items-center gap-2"><Check className="size-4 text-emerald-600" />{f}</li>)}</ul>
+          <ul className="grid gap-2 text-sm">{["Unlimited projects", "SSO and audit log", "Priority support"].map((f) => <li key={f} className="flex items-center gap-2"><Check className="size-4 text-emerald-700" />{f}</li>)}</ul>
           <Button size="lg">Start 14-day trial</Button>
         </div>
       </div>

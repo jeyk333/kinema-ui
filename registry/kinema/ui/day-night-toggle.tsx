@@ -1,8 +1,9 @@
 "use client";
 
 import * as React from "react";
-import { motion, useReducedMotion } from "motion/react";
+import { motion } from "motion/react";
 
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 const STARS = [[12, 6, 1.2], [22, 14, 0.8], [8, 18, 0.9], [30, 7, 1], [18, 22, 0.7]];

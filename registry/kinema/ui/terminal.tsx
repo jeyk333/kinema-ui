@@ -1,8 +1,9 @@
 "use client";
 
 import * as React from "react";
-import { motion, useInView, useReducedMotion } from "motion/react";
+import { motion, useInView } from "motion/react";
 
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 type Line = { type: "cmd"; text: string; delay?: number } | { type: "out"; text: string; tone?: "ok" | "warn" | "err" | "dim"; delay?: number } | { type: "progress"; text: string; delay?: number };

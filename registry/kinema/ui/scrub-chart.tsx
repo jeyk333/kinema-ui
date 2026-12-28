@@ -1,10 +1,10 @@
 "use client";
 
 import * as React from "react";
-import { animate, motion, useMotionValue, useReducedMotion, useSpring } from "motion/react";
+import { animate, motion, useMotionValue, useSpring } from "motion/react";
 
 import { cn } from "@/lib/utils";
-import { useSprings } from "@/lib/motion";
+import { useReducedMotion, useSprings } from "@/lib/motion";
 
 type Point = { label: string; value: number };
 

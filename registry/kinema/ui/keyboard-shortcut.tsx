@@ -1,8 +1,9 @@
 "use client";
 
 import * as React from "react";
-import { motion, useReducedMotion } from "motion/react";
+import { motion } from "motion/react";
 
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 const SYMBOL: Record<string, string> = { mod: "⌘", cmd: "⌘", ctrl: "⌃", shift: "⇧", alt: "⌥", option: "⌥", enter: "↵", esc: "Esc", up: "↑", down: "↓", left: "←", right: "→", backspace: "⌫", tab: "⇥", space: "Space" };
@@ -39,7 +40,7 @@ function KeyboardShortcut({ keys, onTrigger, listen = true, size = "md", classNa
   const sz = { sm: "h-6 min-w-6 text-[11px] px-1.5", md: "h-8 min-w-8 text-sm px-2", lg: "h-12 min-w-12 text-lg px-3" }[size];
 
   return (
-    <kbd data-slot="keyboard-shortcut" className={cn("inline-flex items-center gap-1 font-sans", className)} aria-label={keys.map(label).join(" + ")}>
+    <kbd data-slot="keyboard-shortcut" role="img" className={cn("inline-flex items-center gap-1 font-sans", className)} aria-label={keys.map(label).join(" + ")}>
       {keys.map((k, i) => {
         const c = codeOf(k);
         const pressed = down.has(c.length === 1 ? c.toLowerCase() : c);

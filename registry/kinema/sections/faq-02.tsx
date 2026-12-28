@@ -1,8 +1,9 @@
 "use client";
 
 import * as React from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import { Search } from "lucide-react";
+import { useReducedMotion } from "@/lib/motion";
 
 const FAQ = [
   { cat: "Billing", q: "Can I change plans later?", a: "Yes. Upgrades apply straight away and we prorate the difference. Downgrades start at your next billing date." },

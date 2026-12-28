@@ -1,11 +1,12 @@
 "use client";
 
 import * as React from "react";
-import { motion, useReducedMotion } from "motion/react";
+import { motion } from "motion/react";
 import { PartyPopper } from "lucide-react";
 
 import { FormWizard } from "@/registry/kinema/ui/form-wizard";
 import { PhoneInput } from "@/registry/kinema/ui/phone-input";
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 const field = "h-10 w-full rounded-lg border bg-background px-3 text-sm outline-none focus:ring-2 focus:ring-ring";

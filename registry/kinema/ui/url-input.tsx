@@ -1,9 +1,10 @@
 "use client";
 
 import * as React from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import { Check, Globe, Link2 } from "lucide-react";
 
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 const parse = (s: string) => {
@@ -38,7 +39,7 @@ function UrlInput({ value: valueProp, onValueChange, label = "Website", placehol
         <span className="grid size-10 place-items-center text-muted-foreground">
           <AnimatePresence mode="popLayout" initial={false}>
             {u ? (
-              <motion.span key="ok" initial={reduce ? false : { scale: 0, rotate: -90 }} animate={{ scale: 1, rotate: 0 }} className="grid size-6 place-items-center rounded-md text-[11px] font-bold text-white" style={{ background: `oklch(0.6 0.15 ${[...(host ?? "")].reduce((a, c) => a + c.charCodeAt(0), 0) % 360})` }}>{host?.[0]?.toUpperCase()}</motion.span>
+              <motion.span key="ok" initial={reduce ? false : { scale: 0, rotate: -90 }} animate={{ scale: 1, rotate: 0 }} className="grid size-6 place-items-center rounded-md text-[11px] font-bold text-white" style={{ background: `oklch(0.5 0.14 ${[...(host ?? "")].reduce((a, c) => a + c.charCodeAt(0), 0) % 360})` }}>{host?.[0]?.toUpperCase()}</motion.span>
             ) : (
               <motion.span key="no" initial={reduce ? false : { scale: 0 }} animate={{ scale: 1 }}><Link2 className="size-4" /></motion.span>
             )}

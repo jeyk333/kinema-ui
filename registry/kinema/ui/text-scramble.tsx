@@ -1,8 +1,9 @@
 "use client";
 
 import * as React from "react";
-import { useInView, useReducedMotion } from "motion/react";
+import { useInView } from "motion/react";
 
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 const GLYPHS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789#%&*+=<>/";
@@ -45,7 +46,8 @@ function TextScramble({ text, trigger = "view", speed = 1, as: Tag = "span", cla
   }, [seen, text]);
   React.useEffect(() => () => cancelAnimationFrame(raf.current), []);
   return (
-    <Tag ref={ref as never} data-slot="text-scramble" aria-label={text} onPointerEnter={trigger === "hover" ? run : undefined} onFocus={trigger === "hover" ? run : undefined} className={cn("inline-block font-mono tabular-nums", className)}>
+    <Tag ref={ref as never} data-slot="text-scramble" onPointerEnter={trigger === "hover" ? run : undefined} onFocus={trigger === "hover" ? run : undefined} className={cn("inline-block font-mono tabular-nums", className)}>
+      <span className="sr-only">{text}</span>
       <span aria-hidden="true">{out}</span>
     </Tag>
   );

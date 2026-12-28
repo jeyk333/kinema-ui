@@ -1,10 +1,11 @@
 "use client";
 
 import * as React from "react";
-import { motion, useReducedMotion } from "motion/react";
+import { motion } from "motion/react";
 import { UploadCloud } from "lucide-react";
 
 import { UploadQueue, type UploadItem } from "@/registry/kinema/ui/upload-queue";
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 const START: UploadItem[] = [

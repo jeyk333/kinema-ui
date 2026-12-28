@@ -72,3 +72,19 @@ export const fade: Variants = {
   visible: { opacity: 1 },
   exit: { opacity: 0 },
 };
+
+const REDUCE_QUERY = "(prefers-reduced-motion: reduce)";
+function subscribeReduce(cb: () => void) {
+  const m = window.matchMedia(REDUCE_QUERY);
+  m.addEventListener("change", cb);
+  return () => m.removeEventListener("change", cb);
+}
+
+/**
+ * Like motion's useReducedMotion, but safe for server rendering: it reports
+ * false while hydrating (matching the server HTML) and the real preference
+ * right after, so pages never hit a hydration mismatch.
+ */
+export function useReducedMotion(): boolean {
+  return React.useSyncExternalStore(subscribeReduce, () => window.matchMedia(REDUCE_QUERY).matches, () => false);
+}

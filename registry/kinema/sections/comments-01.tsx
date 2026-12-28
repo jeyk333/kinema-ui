@@ -1,10 +1,11 @@
 "use client";
 
 import * as React from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import { Heart, MessageCircle } from "lucide-react";
 
 import { Button } from "@/registry/kinema/ui/button";
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 type C = { id: string; who: string; color: string; when: string; text: string; likes: number; liked?: boolean; replies: C[] };

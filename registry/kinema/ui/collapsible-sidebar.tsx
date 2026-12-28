@@ -1,9 +1,10 @@
 "use client";
 
 import * as React from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import { ChevronRight, PanelLeftClose, PanelLeftOpen } from "lucide-react";
 
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 export type NavItem = { id: string; label: string; icon: React.ReactNode; badge?: number; children?: { id: string; label: string }[] };

@@ -1,8 +1,9 @@
 "use client";
 
 import * as React from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import { ArrowRight, Check, Mail } from "lucide-react";
+import { useReducedMotion } from "@/lib/motion";
 
 /** Newsletter sign-up where the field turns into an envelope that flies off when you subscribe. */
 export function Newsletter01() {

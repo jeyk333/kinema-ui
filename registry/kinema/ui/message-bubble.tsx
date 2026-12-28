@@ -1,9 +1,10 @@
 "use client";
 
 import * as React from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import { Check, CheckCheck, SmilePlus } from "lucide-react";
 
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 const QUICK = ["❤️", "😂", "👍", "😮", "😢", "🙏"];
@@ -57,7 +58,7 @@ function MessageBubble({ text, mine = false, time, status, reactions: reactionsP
               {time}
               {mine && status && (
                 <AnimatePresence mode="popLayout" initial={false}>
-                  <motion.span key={status} initial={reduce ? false : { scale: 0.4, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} transition={spring} aria-label={status} className={cn(status === "read" && "text-sky-300")}>
+                  <motion.span key={status} initial={reduce ? false : { scale: 0.4, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} transition={spring} role="img" aria-label={status} className={cn(status === "read" && "text-sky-300")}>
                     {status === "sent" ? <Check className="size-3" /> : <CheckCheck className="size-3" />}
                   </motion.span>
                 </AnimatePresence>

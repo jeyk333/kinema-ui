@@ -1,15 +1,16 @@
 "use client";
 
 import * as React from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
+import { useReducedMotion } from "@/lib/motion";
 
 const POSTS = [
-  { id: 1, cat: "Craft", title: "Springs, not durations", excerpt: "Why every animation in a good interface should be interruptible.", date: "Dec 20", min: 6, tone: "oklch(0.62 0.17 265)" },
-  { id: 2, cat: "Engineering", title: "Hydration without tears", excerpt: "Locale formats, random numbers and other ways to break SSR.", date: "Dec 12", min: 8, tone: "oklch(0.7 0.15 165)" },
-  { id: 3, cat: "Craft", title: "The case for tiny details", excerpt: "A focus ring, a caret, a 2px shadow. Small things people feel.", date: "Dec 2", min: 4, tone: "oklch(0.75 0.14 70)" },
-  { id: 4, cat: "Product", title: "Shipping a design system alone", excerpt: "What I kept, what I cut, and what I would do again.", date: "Nov 24", min: 7, tone: "oklch(0.65 0.19 20)" },
-  { id: 5, cat: "Engineering", title: "Physics in 60 lines", excerpt: "A tiny box collider for tags that fall and stack.", date: "Nov 15", min: 5, tone: "oklch(0.68 0.13 220)" },
-  { id: 6, cat: "Product", title: "Pricing a component library", excerpt: "One-time or yearly? What the numbers said.", date: "Nov 3", min: 6, tone: "oklch(0.6 0.12 310)" },
+  { id: 1, cat: "Craft", title: "Springs, not durations", excerpt: "Why every animation in a good interface should be interruptible.", date: "Dec 20", min: 6, tone: "oklch(0.5 0.17 265)" },
+  { id: 2, cat: "Engineering", title: "Hydration without tears", excerpt: "Locale formats, random numbers and other ways to break SSR.", date: "Dec 12", min: 8, tone: "oklch(0.5 0.15 165)" },
+  { id: 3, cat: "Craft", title: "The case for tiny details", excerpt: "A focus ring, a caret, a 2px shadow. Small things people feel.", date: "Dec 2", min: 4, tone: "oklch(0.5 0.14 70)" },
+  { id: 4, cat: "Product", title: "Shipping a design system alone", excerpt: "What I kept, what I cut, and what I would do again.", date: "Nov 24", min: 7, tone: "oklch(0.5 0.19 20)" },
+  { id: 5, cat: "Engineering", title: "Physics in 60 lines", excerpt: "A tiny box collider for tags that fall and stack.", date: "Nov 15", min: 5, tone: "oklch(0.5 0.13 220)" },
+  { id: 6, cat: "Product", title: "Pricing a component library", excerpt: "One-time or yearly? What the numbers said.", date: "Nov 3", min: 6, tone: "oklch(0.5 0.12 310)" },
 ];
 const CATS = ["All", "Craft", "Engineering", "Product"];
 

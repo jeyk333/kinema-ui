@@ -1,8 +1,9 @@
 "use client";
 
 import * as React from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 export type StackPerson = { id: string; name: string; color?: string; src?: string };
@@ -30,7 +31,7 @@ function AvatarStack({ people, max = 5, size = 36, className }: { people: StackP
       <ul className="flex items-center" aria-label={`${people.length} people`}>
         {shown.map((p, i) => (
           <motion.li key={p.id} layout animate={{ marginLeft: i === 0 ? 0 : overlap, y: hi === p.id ? -4 : 0, zIndex: hi === p.id ? 20 : shown.length - i }} transition={spring} className="relative">
-            <button type="button" aria-label={p.name} onPointerEnter={() => setHi(p.id)} onFocus={() => setHi(p.id)} className="grid place-items-center rounded-full border-2 border-background text-xs font-semibold text-white outline-none focus-visible:ring-2 focus-visible:ring-ring" style={{ width: size, height: size, background: p.src ? `center/cover url(${p.src})` : p.color ?? `oklch(0.62 0.15 ${HUES[i % HUES.length]})` }}>
+            <button type="button" aria-label={p.name} onPointerEnter={() => setHi(p.id)} onFocus={() => setHi(p.id)} className="grid place-items-center rounded-full border-2 border-background text-xs font-semibold text-white outline-none focus-visible:ring-2 focus-visible:ring-ring" style={{ width: size, height: size, background: p.src ? `center/cover url(${p.src})` : p.color ?? `oklch(0.5 0.14 ${HUES[i % HUES.length]})` }}>
               {!p.src && initials(p.name)}
             </button>
             <AnimatePresence>
@@ -51,7 +52,7 @@ function AvatarStack({ people, max = 5, size = 36, className }: { people: StackP
           <motion.ul initial={reduce ? false : { opacity: 0, y: -4, scale: 0.97 }} animate={{ opacity: 1, y: 0, scale: 1 }} exit={{ opacity: 0, y: -4 }} transition={spring} className="absolute left-0 top-full z-30 mt-2 grid max-h-56 w-52 origin-top-left gap-0.5 overflow-auto rounded-xl border bg-popover p-1 shadow-lg">
             {people.slice(max).map((p, i) => (
               <li key={p.id} className="flex items-center gap-2 rounded-md px-2 py-1.5 text-sm">
-                <span className="grid size-6 place-items-center rounded-full text-[10px] font-semibold text-white" style={{ background: p.color ?? `oklch(0.62 0.15 ${HUES[(i + max) % HUES.length]})` }}>{initials(p.name)}</span>
+                <span className="grid size-6 place-items-center rounded-full text-[10px] font-semibold text-white" style={{ background: p.color ?? `oklch(0.5 0.14 ${HUES[(i + max) % HUES.length]})` }}>{initials(p.name)}</span>
                 {p.name}
               </li>
             ))}

@@ -1,10 +1,11 @@
 "use client";
 
 import * as React from "react";
-import { motion, useReducedMotion } from "motion/react";
+import { motion } from "motion/react";
 
 import { CopyButton } from "@/registry/kinema/ui/copy-button";
 import { Terminal } from "@/registry/kinema/ui/terminal";
+import { useReducedMotion } from "@/lib/motion";
 
 const PMS = { npm: "npx shadcn@latest add @kinema/button", pnpm: "pnpm dlx shadcn@latest add @kinema/button", bun: "bunx --bun shadcn@latest add @kinema/button" } as const;
 

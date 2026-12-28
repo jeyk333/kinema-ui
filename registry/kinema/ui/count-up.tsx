@@ -1,8 +1,9 @@
 "use client";
 
 import * as React from "react";
-import { animate, useInView, useReducedMotion } from "motion/react";
+import { animate, useInView } from "motion/react";
 
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 /**
@@ -20,7 +21,7 @@ function CountUp({ to, from = 0, duration = 1.6, decimals = 0, prefix = "", suff
     const c = animate(from, to, { duration, ease: [0.16, 1, 0.3, 1], onUpdate: (v) => { if (ref.current) ref.current.textContent = fmt(v); } });
     return () => { c.stop(); };
   }, [seen, to, from, duration, reduce, fmt]);
-  return <span ref={ref} data-slot="count-up" className={cn("tabular-nums", className)} aria-label={fmt(to)}>{fmt(from)}</span>;
+  return <span data-slot="count-up" className={cn("tabular-nums", className)}><span className="sr-only">{fmt(to)}</span><span ref={ref} aria-hidden="true">{fmt(from)}</span></span>;
 }
 
 export { CountUp };

@@ -1,12 +1,13 @@
 "use client";
 
 import * as React from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import { Check } from "lucide-react";
 
 import { Button } from "@/registry/kinema/ui/button";
 import { Input, Textarea } from "@/registry/kinema/ui/input";
 import { TagInput } from "@/registry/kinema/ui/tag-input";
+import { useReducedMotion } from "@/lib/motion";
 
 const TOPICS = ["Sales", "Support", "Partnership", "Press"];
 

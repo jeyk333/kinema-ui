@@ -1,10 +1,10 @@
 "use client";
 
 import * as React from "react";
-import { animate, motion, useMotionValue, useReducedMotion } from "motion/react";
+import { animate, motion, useMotionValue } from "motion/react";
 
 import { cn } from "@/lib/utils";
-import { useSprings } from "@/lib/motion";
+import { useReducedMotion, useSprings } from "@/lib/motion";
 import { useControllableState } from "@/registry/kinema/hooks/use-controllable-state";
 
 type Item = { value: string; label: React.ReactNode; disabled?: boolean };

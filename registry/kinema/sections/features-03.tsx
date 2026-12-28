@@ -1,14 +1,15 @@
 "use client";
 
 import * as React from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import { BarChart3, Bell, CalendarDays, MessagesSquare } from "lucide-react";
+import { useReducedMotion } from "@/lib/motion";
 
 const TABS = [
-  { id: "plan", icon: CalendarDays, title: "Plan", body: "Drag work onto a timeline and see who is overloaded before it happens.", tone: "oklch(0.62 0.17 265)" },
-  { id: "talk", icon: MessagesSquare, title: "Discuss", body: "Threads live next to the work, so decisions never get lost in chat.", tone: "oklch(0.7 0.15 165)" },
-  { id: "ship", icon: Bell, title: "Ship", body: "Release notes write themselves from what was merged this week.", tone: "oklch(0.75 0.14 70)" },
-  { id: "learn", icon: BarChart3, title: "Learn", body: "Cycle time, throughput and focus time, without a spreadsheet.", tone: "oklch(0.65 0.19 20)" },
+  { id: "plan", icon: CalendarDays, title: "Plan", body: "Drag work onto a timeline and see who is overloaded before it happens.", tone: "oklch(0.5 0.17 265)" },
+  { id: "talk", icon: MessagesSquare, title: "Discuss", body: "Threads live next to the work, so decisions never get lost in chat.", tone: "oklch(0.5 0.15 165)" },
+  { id: "ship", icon: Bell, title: "Ship", body: "Release notes write themselves from what was merged this week.", tone: "oklch(0.5 0.14 70)" },
+  { id: "learn", icon: BarChart3, title: "Learn", body: "Cycle time, throughput and focus time, without a spreadsheet.", tone: "oklch(0.5 0.19 20)" },
 ];
 
 /** Feature list on the left that auto-advances with a progress line; the visual on the right morphs to match. */

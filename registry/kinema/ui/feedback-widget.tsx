@@ -1,9 +1,10 @@
 "use client";
 
 import * as React from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import { MessageSquare, X } from "lucide-react";
 
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 const FACES = [{ v: 1, e: "😣", l: "Hate it" }, { v: 2, e: "🙁", l: "Not great" }, { v: 3, e: "😐", l: "It's fine" }, { v: 4, e: "🙂", l: "Good" }, { v: 5, e: "🤩", l: "Love it" }];

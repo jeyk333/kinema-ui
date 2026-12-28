@@ -1,8 +1,9 @@
 "use client";
 
 import * as React from "react";
-import { motion, useAnimationFrame, useMotionValue, useReducedMotion, useSpring } from "motion/react";
+import { motion, useAnimationFrame, useMotionValue, useSpring } from "motion/react";
 
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 /**

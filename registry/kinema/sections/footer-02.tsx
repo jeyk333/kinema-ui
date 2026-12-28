@@ -1,7 +1,8 @@
 "use client";
 
 import * as React from "react";
-import { motion, useReducedMotion } from "motion/react";
+import { motion } from "motion/react";
+import { useReducedMotion } from "@/lib/motion";
 
 const COLS = { Product: ["Features", "Pricing", "Changelog", "Roadmap"], Company: ["About", "Careers", "Blog", "Press"], Help: ["Docs", "Status", "Contact", "Security"] };
 

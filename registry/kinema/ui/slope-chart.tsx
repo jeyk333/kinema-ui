@@ -1,8 +1,9 @@
 "use client";
 
 import * as React from "react";
-import { motion, useReducedMotion } from "motion/react";
+import { motion } from "motion/react";
 
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 type SlopeItem = { id: string; label: string; before: number; after: number };
@@ -41,7 +42,7 @@ function SlopeChart({
 
   return (
     <div data-slot="slope-chart" className={cn("w-full", className)}>
-      <svg viewBox={`0 0 ${W} ${height}`} className="w-full overflow-visible" role="img" aria-label={`Slope chart from ${labels[0]} to ${labels[1]}`}>
+      <svg viewBox={`0 0 ${W} ${height}`} className="w-full overflow-visible" role="group" aria-label={`Slope chart from ${labels[0]} to ${labels[1]}`}>
         <text x={x0} y={8} textAnchor="middle" className="fill-muted-foreground text-[11px] font-medium">{labels[0]}</text>
         <text x={x1} y={8} textAnchor="middle" className="fill-muted-foreground text-[11px] font-medium">{labels[1]}</text>
         <line x1={x0} x2={x0} y1={16} y2={height - 16} className="stroke-border" />

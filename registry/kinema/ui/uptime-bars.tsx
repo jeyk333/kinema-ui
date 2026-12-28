@@ -1,8 +1,9 @@
 "use client";
 
 import * as React from "react";
-import { AnimatePresence, motion, useInView, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion, useInView } from "motion/react";
 
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 export type UptimeDay = { date: string; uptime: number; note?: string };
@@ -48,6 +49,7 @@ function UptimeBars({ name, days, className }: { name: string; days: UptimeDay[]
         {days.map((d, i) => (
           <motion.span
             key={d.date}
+            role="img"
             tabIndex={i === (hi ?? days.length - 1) ? 0 : -1}
             aria-label={`${d.date}: ${d.uptime}%${d.note ? `, ${d.note}` : ""}`}
             onPointerEnter={() => setHi(i)}

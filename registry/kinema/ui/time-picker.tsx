@@ -1,8 +1,9 @@
 "use client";
 
 import * as React from "react";
-import { motion, useReducedMotion } from "motion/react";
+import { motion } from "motion/react";
 
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 function Column({ items, value, onChange, label, format }: { items: number[]; value: number; onChange: (v: number) => void; label: string; format: (n: number) => string }) {

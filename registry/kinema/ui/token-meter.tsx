@@ -1,8 +1,9 @@
 "use client";
 
 import * as React from "react";
-import { AnimatePresence, motion, useReducedMotion, useSpring, useTransform } from "motion/react";
+import { AnimatePresence, motion, useSpring, useTransform } from "motion/react";
 
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 type Segment = { id: string; label: string; tokens: number; tone?: "primary" | "chart-1" | "chart-2" | "chart-3" | "success" | "warning" };

@@ -19,6 +19,8 @@ function Slider({
   max = 100,
   formatValue = (v: number) => String(v),
   showValue = "active",
+  "aria-label": ariaLabel,
+  "aria-labelledby": ariaLabelledby,
   ...props
 }: React.ComponentProps<typeof SliderPrimitive.Root> & {
   formatValue?: (v: number) => string;
@@ -51,6 +53,8 @@ function Slider({
         <SliderPrimitive.Thumb
           key={i}
           aria-valuetext={formatValue(v)}
+          aria-label={ariaLabel ? (values.length > 1 ? `${ariaLabel} ${i === 0 ? "minimum" : "maximum"}` : ariaLabel) : undefined}
+          aria-labelledby={ariaLabel ? undefined : ariaLabelledby}
           className={cn(
             "group/thumb relative block size-[18px] rounded-full border-2 border-primary bg-background shadow-sm outline-none",
             "transition-[transform,box-shadow] duration-200 [transition-timing-function:cubic-bezier(0.34,1.56,0.64,1)]",

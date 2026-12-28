@@ -1,8 +1,9 @@
 "use client";
 
 import * as React from "react";
-import { motion, useReducedMotion } from "motion/react";
+import { motion } from "motion/react";
 import { Check, Minus } from "lucide-react";
+import { useReducedMotion } from "@/lib/motion";
 
 const PLANS = ["Free", "Pro", "Team"] as const;
 const ROWS: { group: string; items: { label: string; v: (boolean | string)[] }[] }[] = [

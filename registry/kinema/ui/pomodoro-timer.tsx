@@ -1,8 +1,9 @@
 "use client";
 
 import * as React from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 const MODES = { focus: { label: "Focus", min: 25, color: "oklch(0.65 0.19 20)" }, short: { label: "Short break", min: 5, color: "oklch(0.68 0.15 160)" }, long: { label: "Long break", min: 15, color: "oklch(0.62 0.15 250)" } } as const;
@@ -72,7 +73,7 @@ function PomodoroTimer({ minutes, speed = 1, onComplete, className }: { /** Over
         </motion.button>
         <button type="button" onClick={() => { setLeft(total); setRunning(false); }} className="h-11 rounded-full border px-4 text-sm font-medium outline-none hover:bg-accent focus-visible:ring-2 focus-visible:ring-ring/50">Reset</button>
       </div>
-      <div className="flex items-center gap-2" aria-label={`${done % 4} of 4 focus sessions done`}>
+      <div className="flex items-center gap-2" role="img" aria-label={`${done % 4} of 4 focus sessions done`}>
         {[0, 1, 2, 3].map((i) => (
           <motion.span key={i} className="size-2.5 rounded-full border" animate={{ backgroundColor: i < done % 4 || (done > 0 && done % 4 === 0) ? MODES.focus.color : "rgba(0,0,0,0)", scale: i === (done - 1) % 4 ? [1, 1.5, 1] : 1 }} transition={{ duration: 0.4 }} />
         ))}

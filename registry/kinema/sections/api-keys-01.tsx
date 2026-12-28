@@ -1,12 +1,13 @@
 "use client";
 
 import * as React from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import { Copy, Eye, EyeOff, KeyRound, Plus } from "lucide-react";
 
 import { Button } from "@/registry/kinema/ui/button";
 import { HoldToConfirm } from "@/registry/kinema/ui/hold-to-confirm";
 import { toast } from "@/registry/kinema/ui/toast";
+import { useReducedMotion } from "@/lib/motion";
 
 type Key = { id: string; name: string; secret: string; created: string; used: string };
 const mk = (n: number) => {

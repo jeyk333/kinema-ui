@@ -1,10 +1,11 @@
 "use client";
 
 import * as React from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import { CheckCircle2, ChevronDown } from "lucide-react";
 
 import { UptimeBars, type UptimeDay } from "@/registry/kinema/ui/uptime-bars";
+import { useReducedMotion } from "@/lib/motion";
 
 function days(seed: number, incidents: Record<number, [number, string]>): UptimeDay[] {
   return Array.from({ length: 90 }, (_, i) => {
@@ -27,7 +28,7 @@ export function Status01() {
   const [open, setOpen] = React.useState<string | null>("1");
   return (
     <section className="mx-auto grid max-w-3xl gap-8 px-5 py-20">
-      <div className="flex items-center gap-3 rounded-2xl bg-emerald-500 px-5 py-4 text-white">
+      <div className="flex items-center gap-3 rounded-2xl bg-emerald-700 px-5 py-4 text-white">
         <CheckCircle2 className="size-6" />
         <div><p className="font-semibold">All systems operational</p><p className="text-sm text-white/80">Checked 1 minute ago</p></div>
       </div>

@@ -1,8 +1,9 @@
 "use client";
 
 import * as React from "react";
-import { motion, useReducedMotion, useScroll, useTransform, type MotionValue } from "motion/react";
+import { motion, useScroll, useTransform, type MotionValue } from "motion/react";
 
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 function Word({ children, range, progress }: { children: string; range: [number, number]; progress: MotionValue<number> }) {
@@ -27,7 +28,8 @@ function TextReveal({ text, offset = ["start 85%", "end 45%"], className }: { te
   const words = text.split(" ");
   if (reduce) return <p data-slot="text-reveal" className={cn("text-3xl font-semibold leading-tight tracking-tight sm:text-5xl", className)}>{text}</p>;
   return (
-    <p ref={ref} data-slot="text-reveal" aria-label={text} className={cn("text-3xl font-semibold leading-tight tracking-tight sm:text-5xl", className)}>
+    <p ref={ref} data-slot="text-reveal" className={cn("text-3xl font-semibold leading-tight tracking-tight sm:text-5xl", className)}>
+      <span className="sr-only">{text}</span>
       <span aria-hidden="true">
         {words.map((w, i) => <Word key={i} progress={scrollYProgress} range={[i / words.length, (i + 1) / words.length]}>{w}</Word>)}
       </span>

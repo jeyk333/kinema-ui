@@ -1,9 +1,10 @@
 "use client";
 
 import * as React from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import { Check, ChevronDown, PartyPopper } from "lucide-react";
 
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 export type ChecklistTask = { id: string; title: string; description?: string; action?: { label: string; onClick?: () => void } };
@@ -34,7 +35,7 @@ function OnboardingChecklist({ tasks, done: doneProp, defaultDone = [], onDoneCh
       <button type="button" aria-expanded={!collapsed} onClick={() => setCollapsed((c) => !c)} className="flex w-full items-center gap-3 p-4 text-left outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring">
         <span className="relative grid size-10 place-items-center">
           <svg viewBox="0 0 40 40" className="absolute inset-0 -rotate-90" aria-hidden="true"><circle cx="20" cy="20" r="17" fill="none" stroke="currentColor" strokeOpacity={0.1} strokeWidth="4" /><motion.circle cx="20" cy="20" r="17" fill="none" stroke={all ? "oklch(0.68 0.17 150)" : "var(--primary)"} strokeWidth="4" strokeLinecap="round" initial={false} animate={{ pathLength: pct }} transition={spring} /></svg>
-          {all ? <PartyPopper className="size-4 text-emerald-600" /> : <span className="text-xs font-semibold tabular-nums">{done.length}/{tasks.length}</span>}
+          {all ? <PartyPopper className="size-4 text-emerald-700" /> : <span className="text-xs font-semibold tabular-nums">{done.length}/{tasks.length}</span>}
         </span>
         <span className="flex-1"><span className="block font-semibold">{all ? "You're all set" : title}</span><span className="text-xs text-muted-foreground">{all ? "Nice work. Everything is ready." : `${tasks.length - done.length} steps left`}</span></span>
         <motion.span animate={{ rotate: collapsed ? 180 : 0 }} transition={spring}><ChevronDown className="size-4 text-muted-foreground" /></motion.span>

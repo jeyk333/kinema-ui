@@ -1,8 +1,9 @@
 "use client";
 
 import * as React from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 /**
@@ -31,9 +32,9 @@ function PricingToggle({ value: valueProp, defaultValue = "yearly", onValueChang
       <div className="relative">
         <AnimatePresence mode="popLayout">
           {value === "yearly" ? (
-            <motion.span key="save" initial={reduce ? false : { scale: 0.5, opacity: 0, rotate: -8 }} animate={{ scale: 1, opacity: 1, rotate: -3 }} exit={{ scale: 0.6, opacity: 0 }} transition={{ type: "spring", bounce: 0.55, visualDuration: 0.4 }} className="inline-block rounded-full bg-emerald-500 px-2.5 py-1 text-xs font-semibold text-white shadow-sm">{savings}</motion.span>
+            <motion.span key="save" initial={reduce ? false : { scale: 0.5, opacity: 0, rotate: -8 }} animate={{ scale: 1, opacity: 1, rotate: -3 }} exit={{ scale: 0.6, opacity: 0 }} transition={{ type: "spring", bounce: 0.55, visualDuration: 0.4 }} className="inline-block rounded-full bg-emerald-700 px-2.5 py-1 text-xs font-semibold text-white shadow-sm">{savings}</motion.span>
           ) : (
-            <motion.button key="hint" type="button" onClick={() => set("yearly")} initial={reduce ? false : { opacity: 0, x: -6 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0 }} className="flex items-center gap-1 text-xs font-medium text-emerald-600 outline-none hover:underline focus-visible:ring-2 focus-visible:ring-ring">
+            <motion.button key="hint" type="button" onClick={() => set("yearly")} initial={reduce ? false : { opacity: 0, x: -6 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0 }} className="flex items-center gap-1 text-xs font-medium text-emerald-700 outline-none hover:underline focus-visible:ring-2 focus-visible:ring-ring">
               <svg width="26" height="14" viewBox="0 0 26 14" aria-hidden="true"><motion.path d="M25 7 C 18 1, 8 1, 3 7 M3 7 l5 -4 M3 7 l6 2" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" initial={{ pathLength: reduce ? 1 : 0 }} animate={{ pathLength: 1 }} transition={{ duration: 0.6 }} /></svg>
               {savings} yearly
             </motion.button>

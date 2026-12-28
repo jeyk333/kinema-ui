@@ -1,8 +1,9 @@
 "use client";
 
 import * as React from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 const GROUPS: { id: string; label: string; icon: string; items: [string, string][] }[] = [
@@ -62,7 +63,7 @@ function EmojiPicker({ onPick, className }: { onPick?: (emoji: string) => void; 
       )}
       <div
         ref={gridRef}
-        role="grid"
+        role="group"
         aria-label="Emoji"
         className="grid h-48 content-start gap-0.5 overflow-y-auto p-2"
         style={{ gridTemplateColumns: `repeat(${COLS}, minmax(0, 1fr))` }}
@@ -79,8 +80,7 @@ function EmojiPicker({ onPick, className }: { onPick?: (emoji: string) => void; 
           <motion.button
             key={e}
             type="button"
-            role="gridcell"
-            tabIndex={i === active ? 0 : -1}
+                        tabIndex={i === active ? 0 : -1}
             aria-label={n}
             onClick={() => pick(e)}
             onFocus={() => (setActive(i), setHover([e, n]))}

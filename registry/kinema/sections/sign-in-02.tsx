@@ -1,12 +1,13 @@
 "use client";
 
 import * as React from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import { ArrowLeft, Mail } from "lucide-react";
 
 import { Button } from "@/registry/kinema/ui/button";
 import { Input } from "@/registry/kinema/ui/input";
 import { OtpInput } from "@/registry/kinema/ui/otp-input";
+import { useReducedMotion } from "@/lib/motion";
 
 /** Passwordless sign-in: email, then a 6-digit code, with the card resizing smoothly between steps. Codes starting 123 pass. */
 export function SignIn02() {

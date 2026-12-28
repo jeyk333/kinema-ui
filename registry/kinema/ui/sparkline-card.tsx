@@ -1,9 +1,10 @@
 "use client";
 
 import * as React from "react";
-import { motion, useInView, useReducedMotion } from "motion/react";
+import { motion, useInView } from "motion/react";
 import { ArrowDownRight, ArrowUpRight } from "lucide-react";
 
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 /**
@@ -34,7 +35,7 @@ function SparklineCard({ label, data, format = (n: number) => n.toLocaleString("
           <p className="text-2xl font-semibold tabular-nums" aria-live="polite">{format(shown)}</p>
           <p className="h-4 text-xs text-muted-foreground">{hi !== null && points ? points[hi] : ""}</p>
         </div>
-        <span className={cn("flex items-center gap-0.5 rounded-full px-2 py-0.5 text-xs font-medium tabular-nums", good ? "bg-emerald-500/15 text-emerald-700 dark:text-emerald-400" : "bg-red-500/15 text-red-700 dark:text-red-400")}>
+        <span className={cn("flex items-center gap-0.5 rounded-full px-2 py-0.5 text-xs font-medium tabular-nums", good ? "bg-emerald-500/15 text-emerald-800 dark:text-emerald-400" : "bg-red-500/15 text-red-700 dark:text-red-400")}>
           {delta >= 0 ? <ArrowUpRight className="size-3" /> : <ArrowDownRight className="size-3" />}
           {Math.abs(delta).toFixed(1)}%
         </span>

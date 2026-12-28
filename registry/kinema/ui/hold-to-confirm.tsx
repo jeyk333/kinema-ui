@@ -1,8 +1,9 @@
 "use client";
 
 import * as React from "react";
-import { animate, motion, useAnimate, useMotionValue, useReducedMotion, useTransform } from "motion/react";
+import { animate, motion, useAnimate, useMotionValue, useTransform } from "motion/react";
 
+import { useReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 
 type Phase = "idle" | "holding" | "done";
