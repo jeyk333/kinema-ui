@@ -44,6 +44,11 @@
           "initial-value": "0deg",
           "inherits": "false"
         },
+        "@property --font-sans": {
+          "syntax": "\"*\"",
+          "initial-value": "ui-sans-serif, system-ui, sans-serif",
+          "inherits": "true"
+        },
         "@keyframes kinema-turn": {
           "to": {
             "--kinema-angle": "360deg"
