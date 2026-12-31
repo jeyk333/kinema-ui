@@ -4,9 +4,9 @@ import * as React from "react";
 import { MotionConfig, type Transition, type Variants } from "motion/react";
 
 /**
- * Kinema motion language. Every component pulls its springs from here, so the
- * whole library moves the same way. Wrap your app in <KinemaMotion> to retune
- * speed and bounce everywhere at once.
+ * Kinema motion language. The core components pull their springs from here, so
+ * they move the same way. Wrap your app in <KinemaMotion> to retune their speed
+ * and bounce at once. Components with their own choreography keep their timing.
  */
 const base = {
   /** Default: quick, settles with a hint of overshoot. */
@@ -48,7 +48,7 @@ export function useSprings() {
   return React.useMemo(() => build(speed, bounce), [speed, bounce]);
 }
 
-/** Set motion speed and bounce for everything inside. Also honours Reduce Motion. */
+/** Set motion speed and bounce for the components inside that use these springs. Also honours Reduce Motion. */
 export function KinemaMotion({ speed = 1, bounce = 1, children }: MotionPrefs & { children: React.ReactNode }) {
   const value = React.useMemo(() => ({ speed, bounce }), [speed, bounce]);
   return React.createElement(
