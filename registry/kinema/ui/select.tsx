@@ -22,7 +22,7 @@ function SelectTrigger({ className, children, ...props }: React.ComponentProps<t
       {...props}
     >
       {children}
-      <SelectPrimitive.Icon asChild>
+      <SelectPrimitive.Icon {...{ asChild: true }}>
         <svg viewBox="0 0 16 16" className="size-4 shrink-0 text-muted-foreground transition-transform duration-300 ease-kinema group-data-[state=open]:rotate-180" aria-hidden="true">
           <path d="M4 6l4 4 4-4" stroke="currentColor" strokeWidth="1.6" fill="none" strokeLinecap="round" strokeLinejoin="round" />
         </svg>

@@ -54,7 +54,7 @@ function DialogContent({
     <AnimatePresence>
       {open && (
         <DialogPrimitive.Portal forceMount>
-          <DialogPrimitive.Overlay forceMount asChild>
+          <DialogPrimitive.Overlay forceMount {...{ asChild: true }}>
             <motion.div
               data-slot="dialog-overlay"
               className="fixed inset-0 z-50 bg-black/40 backdrop-blur-[2px]"
@@ -67,7 +67,7 @@ function DialogContent({
           <div className="pointer-events-none fixed inset-0 z-50 grid place-items-center p-4">
             <DialogPrimitive.Content
               forceMount
-              asChild
+              {...{ asChild: true }}
               onInteractOutside={(e) => {
                 onInteractOutside?.(e);
                 if (!dismissible) refuse(e as unknown as Event);

@@ -58,7 +58,7 @@ export function Breadcrumb({
               </DropdownMenuTrigger>
               <DropdownMenuContent align="start">
                 {hidden.map((c) => (
-                  <DropdownMenuItem key={c.label} asChild><a href={c.href ?? "#"}>{c.label}</a></DropdownMenuItem>
+                  <DropdownMenuItem key={c.label} {...{ asChild: true }}><a href={c.href ?? "#"}>{c.label}</a></DropdownMenuItem>
                 ))}
               </DropdownMenuContent>
             </DropdownMenu>

@@ -98,7 +98,7 @@ export function Combobox(props: Single | Multi) {
 
   return (
     <PopoverPrimitive.Root open={open} onOpenChange={setOpen}>
-      <PopoverPrimitive.Anchor asChild>
+      <PopoverPrimitive.Anchor {...{ asChild: true }}>
         <div
           data-slot="combobox"
           onClick={() => {

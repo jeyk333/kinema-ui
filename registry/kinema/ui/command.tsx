@@ -198,11 +198,11 @@ export function CommandDialog({
       <AnimatePresence>
         {open && (
           <DialogPrimitive.Portal forceMount>
-            <DialogPrimitive.Overlay forceMount asChild>
+            <DialogPrimitive.Overlay forceMount {...{ asChild: true }}>
               <motion.div className="fixed inset-0 z-50 bg-black/40 backdrop-blur-[2px]" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} />
             </DialogPrimitive.Overlay>
             <div className="pointer-events-none fixed inset-0 z-50 flex justify-center px-4 pt-[14vh]">
-              <DialogPrimitive.Content forceMount asChild aria-describedby={undefined}>
+              <DialogPrimitive.Content forceMount {...{ asChild: true }} aria-describedby={undefined}>
                 <motion.div
                   className="pointer-events-auto h-fit w-full max-w-xl outline-none"
                   initial={{ opacity: 0, scale: 0.96, y: -8, filter: "blur(4px)" }}

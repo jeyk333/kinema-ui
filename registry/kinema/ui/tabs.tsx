@@ -116,7 +116,7 @@ function TabsContent({ className, value, children, ...props }: React.ComponentPr
   return (
     <AnimatePresence mode="popLayout" initial={false} custom={ctx.direction}>
       {ctx.value === value && (
-        <TabsPrimitive.Content key={value} value={value} forceMount asChild {...props}>
+        <TabsPrimitive.Content key={value} value={value} forceMount {...{ asChild: true }} {...props}>
           <motion.div
             data-slot="tabs-content"
             custom={ctx.direction}

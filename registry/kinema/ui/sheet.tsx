@@ -65,7 +65,7 @@ function SheetContent({
     <AnimatePresence>
       {open && (
         <SheetPrimitive.Portal forceMount>
-          <SheetPrimitive.Overlay forceMount asChild>
+          <SheetPrimitive.Overlay forceMount {...{ asChild: true }}>
             <motion.div
               className="fixed inset-0 z-50 bg-black/40"
               initial={{ opacity: 0 }}
@@ -73,7 +73,7 @@ function SheetContent({
               exit={{ opacity: 0 }}
             />
           </SheetPrimitive.Overlay>
-          <SheetPrimitive.Content forceMount asChild {...props}>
+          <SheetPrimitive.Content forceMount {...{ asChild: true }} {...props}>
             <motion.div
               data-slot="sheet-content"
               className={cn(

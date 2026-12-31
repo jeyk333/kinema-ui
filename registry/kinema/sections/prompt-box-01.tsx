@@ -93,7 +93,7 @@ export function PromptBox01({
         />
         <div className="flex items-center gap-1 p-2">
           <Tooltip>
-            <TooltipTrigger asChild>
+            <TooltipTrigger {...{ asChild: true }}>
               <button type="button" aria-label="Attach files" onClick={() => fileRef.current?.click()} className="inline-flex size-8 items-center justify-center rounded-lg text-muted-foreground transition hover:bg-accent hover:text-foreground active:scale-90">
                 <Paperclip className="size-4" />
               </button>
