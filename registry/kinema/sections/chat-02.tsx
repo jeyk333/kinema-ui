@@ -18,7 +18,11 @@ export function Chat02() {
   const [text, setText] = React.useState("");
   const [typing, setTyping] = React.useState(false);
   const end = React.useRef<HTMLDivElement>(null);
-  React.useEffect(() => { end.current?.scrollIntoView({ block: "end" }); }, [msgs, typing]);
+  React.useEffect(() => {
+    // Scroll the message list only, never the page around it.
+    const box = end.current?.closest<HTMLElement>(".overflow-y-auto");
+    box?.scrollTo({ top: box.scrollHeight });
+  }, [msgs, typing]);
   const send = () => {
     if (!text.trim()) return;
     setMsgs((m) => [...m, { from: "me", text: text.trim() }]);

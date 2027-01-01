@@ -82,7 +82,14 @@ export function Command({
 
   React.useEffect(() => setActive(0), [query]);
   React.useEffect(() => {
-    listRef.current?.querySelector(`[data-index="${active}"]`)?.scrollIntoView({ block: "nearest" });
+    // Keep the active row visible by scrolling the list only. scrollIntoView would also scroll the page.
+    const list = listRef.current;
+    const row = list?.querySelector<HTMLElement>(`[data-index="${active}"]`);
+    if (!list || !row) return;
+    const top = row.getBoundingClientRect().top - list.getBoundingClientRect().top + list.scrollTop;
+    if (active === 0) list.scrollTop = 0;
+    else if (top < list.scrollTop) list.scrollTop = Math.max(0, top - 6);
+    else if (top + row.offsetHeight > list.scrollTop + list.clientHeight) list.scrollTop = top + row.offsetHeight - list.clientHeight + 6;
   }, [active]);
 
   const run = (it: CommandItem | undefined) => {
